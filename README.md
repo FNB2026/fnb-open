@@ -1,7 +1,7 @@
 # FNB Open
 
-[![Official site](https://img.shields.io/badge/site-fnbapp.net-0b6bcb)](https://www.fnbapp.net/)
-[![Protocol status](https://img.shields.io/badge/protocol-v0.1.0--preview.1-0b6bcb)](./docs/protocol-preview-status.md)
+[![Official site](https://img.shields.io/badge/site-fnbapp.net-111315)](https://www.fnbapp.net/)
+[![Protocol status](https://img.shields.io/badge/protocol-v0.1.0--preview.1-D9532F)](./docs/protocol-preview-status.md)
 [![Repository Hygiene](https://github.com/FNB2026/fnb-open/actions/workflows/repository-hygiene.yml/badge.svg)](https://github.com/FNB2026/fnb-open/actions/workflows/repository-hygiene.yml)
 
 <p align="center">
@@ -19,6 +19,8 @@ traceable sources, and AI inferences that people can review and correct.
 This repository contains the public manifesto, domain model, protocol artifacts, synthetic examples, and community governance documents.
 
 **The official product is in development and validation.** Its implementation remains private until the security, privacy, and beta readiness gates are complete. Public protocol evidence is available in the [preview status and verification notes](./docs/protocol-preview-status.md).
+
+> **Current stage:** Primary engineering is focused on real-device daily validation on iOS and Android and cross-platform desktop node launcher builds (macOS / Windows / Linux). The public protocol stays frozen at `v0.1.0-preview.1` without expanding new protocol surfaces until field validation settles.
 
 ---
 
@@ -64,9 +66,11 @@ FNB is built on the belief that:
 ### Public Now
 - Manifesto
 - Domain model documentation
-- Protocol RFCs (RFC-0001, RFC-0002, and RFC-0003 Accepted)
+- Protocol RFCs (RFC-0001, RFC-0002, RFC-0003, and RFC-0004 Accepted)
 - JSON Schema v0.1, frozen at the immutable `v0.1.0-preview.1` tag
 - Byte-exact SHA-256 schema digest manifest for that frozen release
+- HTTP Object Exchange OpenAPI contract (`specs/openapi/object-exchange`)
+- Protocol-level TypeScript SDK source (`sdk/typescript`, release preparation in progress — not yet published to npm)
 - End-to-end and additional synthetic protocol examples
 - Executable v0.1 conformance fixtures and CI validation
 - Independent conformance runner and compatibility-report format
@@ -77,11 +81,11 @@ FNB is built on the belief that:
 
 ### Planned Public Later (Phase 2+)
 - Additional JSON Schema definitions and conformance rules
-- OpenAPI preview
-- TypeScript SDK
+- Published TypeScript SDK package (source in repo, pending release authorization)
 - Go SDK
 - Mock server
 - Plugin starter
+- Next-stage protocol RFCs (e.g. peer sync and multi-party boundary models, after field validation)
 
 ### Not Public Before Beta Readiness
 - Official backend implementation
@@ -111,9 +115,11 @@ FNB is built on the belief that:
 
 ## Contact / 联系我们
 
+- **Website / 官网**: [www.fnbapp.net](https://www.fnbapp.net/)
 - **Discussions / 社区讨论**: [GitHub Discussions](https://github.com/FNB2026/fnb-open/discussions) — philosophical discussions, protocol proposals, Q&A
 - **Issues / 问题反馈**: [GitHub Issues](https://github.com/FNB2026/fnb-open/issues) — bug reports, documentation issues
 - **Security / 安全报告**: See [SECURITY.md](./SECURITY.md) — report vulnerabilities privately
+- **Email / 联系邮箱**: `yao@fnbapp.net`
 - **Maintainer / 维护者**: [FNB2026 on GitHub](https://github.com/FNB2026)
 
 ## License / 许可证
@@ -145,6 +151,8 @@ FNB 正在探索**面向后平台 AI 时代的本地优先关系与记忆操作�
 本仓库包含公开发布的宣言、领域模型、协议制品、合成样本和社区治理文档。
 
 **官方产品仍在研发与验证中。** 官方产品实现保持私有，直到安全、隐私和 Beta 就绪门禁全部通过。公开协议证据见[预览状态与验证说明](./docs/protocol-preview-status.md)。
+
+> **当前阶段**：研发重心聚焦于双端真机（iOS / Android）日常自用闭环与跨平台桌面节点启动器（Mac / Windows / Linux 平台）验证；公开协议保持 `v0.1.0-preview.1` 冻结，暂不扩张新协议面。
 
 ---
 
@@ -190,9 +198,11 @@ FNB 相信：
 ### 现已公开
 - 宣言
 - 领域模型文档
-- 协议 RFC（RFC-0001、RFC-0002、RFC-0003 已接受）
+- 协议 RFC（RFC-0001、RFC-0002、RFC-0003、RFC-0004 已接受）
 - JSON Schema v0.1，已冻结于不可变标签 `v0.1.0-preview.1`
 - 该冻结版本的逐字节 SHA-256 schema 摘要清单
+- HTTP 对象交换 OpenAPI 契约预览（`specs/openapi/object-exchange`）
+- 协议级 TypeScript SDK 源码（`sdk/typescript`，处于发布准备阶段，尚未公开发版）
 - 端到端及其他合成协议示例
 - 可执行的 v0.1 一致性夹具与 CI 校验
 - 独立一致性运行器与兼容性报告格式
@@ -203,11 +213,11 @@ FNB 相信：
 
 ### 计划后续公开（Phase 2+）
 - 更多 JSON Schema 定义与一致性规则
-- OpenAPI 预览
-- TypeScript SDK
+- TypeScript SDK 正式预览发版（源码已在仓内，待授权发布）
 - Go SDK
 - Mock 服务器
 - 插件启动模板
+- 下一阶段协议 RFC（例如多节点同步与多边关系边界模型，待真机自用稳定后推进）
 
 ### Beta 就绪前不公开
 - 官方后端实现
