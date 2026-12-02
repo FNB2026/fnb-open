@@ -34,7 +34,7 @@
 - [x] Publish an implementation adapter contract and a runner command that tests
       a third-party implementation in any language
 - [x] Accept RFC-0004 (Protocol Object Exchange Transport Binding, 2026-10-09)
-      and publish OpenAPI contract preview (`specs/openapi/object-exchange/`)
+- [ ] Publish OpenAPI preview (`specs/openapi/object-exchange/` contract preview in repo; release tag pending)
 - [ ] Publish TypeScript SDK preview package (source and verification tooling in
       `sdk/typescript/`, release publication pending authorization)
 - [ ] Publish Go SDK preview
