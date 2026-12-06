@@ -20,7 +20,7 @@ This repository contains the public manifesto, domain model, protocol artifacts,
 
 **The official product is in development and validation.** Its implementation remains private until the security, privacy, and beta readiness gates are complete. Public protocol evidence is available in the [preview status and verification notes](./docs/protocol-preview-status.md).
 
-> **Current stage:** Primary engineering is focused on real-device daily validation on iOS and Android and internal cross-platform desktop node launcher release validation (macOS / Windows / Linux; no public installers yet). The public protocol stays frozen at `v0.1.0-preview.1` without expanding new protocol surfaces until field validation settles.
+> **Current stage:** Primary engineering is focused on real-device daily validation on iOS and Android. The cross-platform desktop node launcher (macOS / Windows / Linux) has opened public downloads at v0.3.6 via [fnbapp.net](https://www.fnbapp.net/#downloads); mobile clients remain in real-device validation. The public protocol stays frozen at `v0.1.0-preview.1` without expanding new protocol surfaces until field validation settles.
 
 ---
 
@@ -65,6 +65,7 @@ FNB is built on the belief that:
 
 ### Public Now
 - Manifesto
+- Public desktop downloads: [FNB Node Launcher v0.3.6](https://www.fnbapp.net/#downloads) (macOS / Windows / Linux)
 - Domain model documentation
 - Protocol RFCs (RFC-0001, RFC-0002, RFC-0003, and RFC-0004 Accepted)
 - JSON Schema v0.1, frozen at the immutable `v0.1.0-preview.1` tag
@@ -152,7 +153,7 @@ FNB 正在探索**面向后平台 AI 时代的本地优先关系与记忆操作�
 
 **官方产品仍在研发与验证中。** 官方产品实现保持私有，直到安全、隐私和 Beta 就绪门禁全部通过。公开协议证据见[预览状态与验证说明](./docs/protocol-preview-status.md)。
 
-> **当前阶段**：研发重心聚焦于双端真机（iOS / Android）日常自用闭环与跨平台桌面节点启动器（Mac / Windows / Linux 平台）内部三端发行验证（暂不提供公开安装包）；公开协议保持 `v0.1.0-preview.1` 冻结，暂不扩张新协议面。
+> **当前阶段**：研发重心聚焦于双端真机（iOS / Android）日常自用闭环；跨平台桌面节点启动器（Mac / Windows / Linux）已通过 [fnbapp.net](https://www.fnbapp.net/#downloads) 开放 v0.3.6 公开下载，移动端仍处于真机验证阶段。公开协议保持 `v0.1.0-preview.1` 冻结，暂不扩张新协议面。
 
 ---
 
@@ -197,6 +198,7 @@ FNB 相信：
 
 ### 现已公开
 - 宣言
+- 公开下载：[FNB Node Launcher v0.3.6](https://www.fnbapp.net/#downloads)（macOS / Windows / Linux）
 - 领域模型文档
 - 协议 RFC（RFC-0001、RFC-0002、RFC-0003、RFC-0004 已接受）
 - JSON Schema v0.1，已冻结于不可变标签 `v0.1.0-preview.1`
