@@ -16,7 +16,7 @@ The future of social should return to:
 - Which data can be revoked;
 - Which relationships I should confirm — not have the machine decide for me.
 
-FNB is a **local-first, user-owned, auditable, explainable, correctable personal memory operating system and AI social paradigm platform**.
+FNB is a **local-first, user-owned, auditable, explainable, correctable relationship and memory operating system for the post-platform AI era**.
 
 ---
 
