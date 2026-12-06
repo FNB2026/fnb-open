@@ -1,6 +1,6 @@
 # FNB Public Roadmap
 
-> **Current Stage Alignment:** `v0.1.0-preview.1` remains frozen while primary engineering focuses on iOS/Android real-device daily validation and macOS/Windows/Linux desktop node launcher readiness. New protocol RFCs will be introduced only after field validation settles.
+> **Current Stage Alignment:** `v0.1.0-preview.1` remains frozen while primary engineering focuses on iOS/Android real-device daily validation and internal macOS/Windows/Linux desktop node launcher release validation (no public installers yet). New protocol RFCs will be introduced only after field validation settles.
 
 ## Phase 1: Public Manifesto and Domain Model 🟢
 
@@ -34,7 +34,7 @@
 - [x] Publish an implementation adapter contract and a runner command that tests
       a third-party implementation in any language
 - [x] Accept RFC-0004 (Protocol Object Exchange Transport Binding, 2026-10-09)
-- [ ] Publish OpenAPI preview (`specs/openapi/object-exchange/` contract preview in repo; release tag pending)
+- [ ] Publish OpenAPI preview (`specs/openapi/object-exchange/` contract and `object-exchange-v1.0.0-preview.1` tag with digests in repo; GitHub Release page and announcement pending)
 - [ ] Publish TypeScript SDK preview package (source and verification tooling in
       `sdk/typescript/`, release publication pending authorization)
 - [ ] Publish Go SDK preview

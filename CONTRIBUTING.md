@@ -2,7 +2,7 @@
 
 Thank you for your interest in FNB.
 
-FNB is not just a software project. It is a **local-first personal memory operating system and AI social protocol** centered on data sovereignty, explainable AI, and user-governed relationships.
+FNB is not just a software project. It is a **local-first relationship and memory operating system protocol** centered on data sovereignty, explainable AI, and user-governed relationships.
 
 Before contributing, please read:
 - [MANIFESTO.zh-CN.md](./MANIFESTO.zh-CN.md) — understand the philosophy
