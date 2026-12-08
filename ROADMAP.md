@@ -34,11 +34,14 @@
 - [x] Publish an implementation adapter contract and a runner command that tests
       a third-party implementation in any language
 - [x] Accept RFC-0004 (Protocol Object Exchange Transport Binding, 2026-10-09)
-- [ ] Publish OpenAPI preview (`specs/openapi/object-exchange/` contract and `object-exchange-v1.0.0-preview.1` tag with digests in repo; GitHub Release page and announcement pending)
-- [ ] Publish TypeScript SDK preview package (source and verification tooling in
-      `sdk/typescript/`, release publication pending authorization)
+- [x] Provide the accepted RFC-0004 Object Exchange OpenAPI contract and
+      `object-exchange-v1.0.0-preview.1` tag with digests in repo
+- [ ] Publish the OpenAPI preview GitHub Release page and announcement
+- [x] Implement TypeScript Object Exchange SDK source and release-preparation
+      tooling (unpublished)
+- [ ] Publish TypeScript SDK preview package after publication authorization
 - [ ] Publish Go SDK preview
-- [ ] Publish mock server with synthetic data
+- [x] Provide a local Object Exchange Mock development tool with synthetic data
 
 ## Phase 3: Plugin Ecosystem Preview 📋
 
