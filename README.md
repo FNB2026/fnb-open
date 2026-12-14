@@ -64,10 +64,10 @@ FNB is built on the belief that:
 ## Current Public Boundary
 
 ### Public Now
-- Manifesto
-- Public desktop downloads: [FNB Node Launcher v0.3.6](https://www.fnbapp.net/#downloads) (macOS / Windows / Linux)
+- [FNB Constitution](./CONSTITUTION.md) (highest-order immutable principles) and [Manifesto](./MANIFESTO.en.md)
+- Public desktop downloads: [FNB Node Launcher v0.3.6](https://www.fnbapp.net/#downloads) (macOS / Windows / Linux) & [Interactive Web Demo](https://www.fnbapp.net/demo/)
 - Domain model documentation
-- Protocol RFCs (RFC-0001, RFC-0002, RFC-0003, and RFC-0004 Accepted)
+- Protocol RFCs (RFC-0001~0004 Accepted; [RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) & [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md) `v0.2` Draft skeletons)
 - JSON Schema v0.1, frozen at the immutable `v0.1.0-preview.1` tag
 - Byte-exact SHA-256 schema digest manifest for that frozen release
 - HTTP Object Exchange OpenAPI contract (`specs/openapi/object-exchange`)
@@ -197,10 +197,10 @@ FNB 相信：
 ## 当前公开边界
 
 ### 现已公开
-- 宣言
-- 公开下载：[FNB Node Launcher v0.3.6](https://www.fnbapp.net/#downloads)（macOS / Windows / Linux）
+- [《FNB 项目宪法》](./CONSTITUTION.md)（最高位阶不可变原则）与[《FNB 宣言》](./MANIFESTO.zh-CN.md)
+- 公开下载：[FNB Node Launcher v0.3.6](https://www.fnbapp.net/#downloads)（macOS / Windows / Linux）与[在线交互体验](https://www.fnbapp.net/demo/)
 - 领域模型文档
-- 协议 RFC（RFC-0001、RFC-0002、RFC-0003、RFC-0004 已接受）
+- 协议 RFC（RFC-0001~0004 已接受；[RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) 与 [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md) `v0.2` 草案骨架）
 - JSON Schema v0.1，已冻结于不可变标签 `v0.1.0-preview.1`
 - 该冻结版本的逐字节 SHA-256 schema 摘要清单
 - HTTP 对象交换 OpenAPI 契约预览（`specs/openapi/object-exchange`）
