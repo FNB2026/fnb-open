@@ -5,7 +5,7 @@
 [![Repository Hygiene](https://github.com/FNB2026/fnb-open/actions/workflows/repository-hygiene.yml/badge.svg)](https://github.com/FNB2026/fnb-open/actions/workflows/repository-hygiene.yml)
 
 <p align="center">
-  <b>English</b> | <a href="#中文">中文</a>
+  <b>English</b> | <a href="#fnb-open-中文">中文</a>
 </p>
 
 ---
@@ -20,7 +20,7 @@ This repository contains the public manifesto, domain model, protocol artifacts,
 
 **The official product is in development and validation.** Its implementation remains private until the security, privacy, and beta readiness gates are complete. Public protocol evidence is available in the [preview status and verification notes](./docs/protocol-preview-status.md).
 
-> **Current stage:** Primary engineering is focused on real-device daily validation on iOS and Android. The cross-platform desktop node launcher (macOS / Windows / Linux) has opened public downloads at v0.3.6 via [fnbapp.net](https://www.fnbapp.net/#downloads); mobile clients remain in real-device validation. The public protocol stays frozen at `v0.1.0-preview.1` without expanding new protocol surfaces until field validation settles.
+> **Current stage:** Primary engineering is focused on real-device daily validation on iOS, Android, and Pocket Node. Public desktop downloads (macOS / Windows / Linux) and a 1:1 interactive mobile web demo are live at [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). The frozen `v0.1.0-preview.1` schemas and `object-exchange-v1.0.0-preview.1` contract remain byte-exact and unchanged, while unfrozen `v0.2` draft discussions (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review.
 
 ---
 
@@ -64,44 +64,33 @@ FNB is built on the belief that:
 ## Current Public Boundary
 
 ### Public Now
-- [FNB Constitution](./CONSTITUTION.md) (highest-order immutable principles) and [Manifesto](./MANIFESTO.en.md)
-- Public desktop downloads: [FNB Node Launcher v0.3.6](https://www.fnbapp.net/#downloads) (macOS / Windows / Linux) & [Interactive Web Demo](https://www.fnbapp.net/demo/)
-- Domain model documentation
-- Protocol RFCs (RFC-0001~0004 Accepted; [RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) & [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md) `v0.2` Draft skeletons)
-- JSON Schema v0.1, frozen at the immutable `v0.1.0-preview.1` tag
-- Byte-exact SHA-256 schema digest manifest for that frozen release
-- HTTP Object Exchange OpenAPI contract (`specs/openapi/object-exchange`)
-- Protocol-level TypeScript SDK source (`sdk/typescript`, release preparation in progress — not yet published to npm)
-- End-to-end and additional synthetic protocol examples
-- Executable v0.1 conformance fixtures and CI validation
-- Independent conformance runner and compatibility-report format
-- Generated declaration-only TypeScript protocol bindings
+- [FNB Constitution](./CONSTITUTION.en.md) ([中文](./CONSTITUTION.md)) and [Manifesto](./MANIFESTO.en.md) ([中文](./MANIFESTO.zh-CN.md))
+- Public desktop downloads: [FNB Node Launcher](https://www.fnbapp.net/#downloads) (macOS / Windows / Linux) & [Interactive Web Demo](https://www.fnbapp.net/demo/)
+- Domain model, self-hosting, and operator guides (`docs/`)
+- Accepted Protocol RFCs (`RFC-0001~0004`) and unfrozen `v0.2` Drafts ([RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md), [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md), [`specs/v0.2/`](./specs/v0.2/README.md))
+- JSON Schema v0.1, frozen at the immutable `v0.1.0-preview.1` tag with byte-exact SHA-256 digest manifest
+- HTTP Object Exchange OpenAPI contract (`specs/openapi/object-exchange/v1/`) and [GitHub Pre-release `object-exchange-v1.0.0-preview.1`](https://github.com/FNB2026/fnb-open/releases/tag/object-exchange-v1.0.0-preview.1)
+- Local synthetic Object Exchange Mock tool (`tools/object-exchange-mock.py`)
+- Protocol-level TypeScript SDK source (`sdk/typescript/`, release preparation in progress — not yet published to npm)
+- Executable v0.1 conformance fixtures, independent conformance runner, compatibility-report format, generated TypeScript protocol bindings, and third-party adapter contract 1.0
 - Deterministic synthetic fixture worlds reproducible from a scenario and a seed
-- Third-party implementation conformance through adapter contract 1.0
 - Community governance
 
 ### Planned Public Later (Phase 2+)
-- Additional JSON Schema definitions and conformance rules
-- Published TypeScript SDK package (source in repo, pending release authorization)
-- Go SDK
-- Mock server
-- Plugin starter
-- Next-stage protocol RFCs (e.g. peer sync and multi-party boundary models, after field validation)
+- `v0.2` black-box conformance fixtures for RFC-0005 and RFC-0006
+- Published TypeScript SDK preview package (source in repo, pending publication authorization)
+- Go SDK preview
+- Plugin starter templates
+- Next-stage protocol RFCs after field validation (Gate I sovereign identity & `SignedEndpointRecord`, signed update manifests, Gate F federation & blind mailbox)
 
 ### Not Public Before Beta Readiness
-- Official backend implementation
-- Official mobile app implementation
-- Official web console implementation
-- Authentication internals
-- Worker credential internals
+- Official backend, mobile app, and web console implementations
+- Authentication internals and worker credential internals
 - Production storage and ledger logic
-- Real user data pipelines
-- Real deployment scripts
+- Real user data pipelines and private deployment scripts
 
 ### Never Public
-- Real user data
-- Real chat logs, photos, audio recordings
-- Real relationship graphs
+- Real user data (chat logs, photos, audio recordings, relationship graphs)
 - Private keys or production secrets
 - Private infrastructure topology
 
@@ -109,17 +98,17 @@ FNB is built on the belief that:
 
 | Phase | Focus | Status |
 |-------|-------|--------|
-| Phase 1 | Public manifesto and domain model | 🟢 Now |
-| Phase 2 | Protocol schemas and SDK preview | 🟡 In progress |
-| Phase 3 | Selective engineering modules | 📋 Future |
-| Phase 4 | Full source-code release evaluation after beta | 📋 Future |
+| Phase 1 | Public constitution, manifesto, and domain model | ✅ Complete |
+| Phase 2 | Protocol schemas (`v0.1` frozen, `object-exchange` pre-released, `v0.2` drafts) & SDK preview | 🟡 In progress |
+| Phase 3 | Plugin & MCP ecosystem preview | 📋 Planned |
+| Phase 4 | Selective engineering modules & full source-release evaluation after beta | 📋 Future |
 
 ## Contact / 联系我们
 
 - **Website / 官网**: [www.fnbapp.net](https://www.fnbapp.net/)
 - **Discussions / 社区讨论**: [GitHub Discussions](https://github.com/FNB2026/fnb-open/discussions) — philosophical discussions, protocol proposals, Q&A
 - **Issues / 问题反馈**: [GitHub Issues](https://github.com/FNB2026/fnb-open/issues) — bug reports, documentation issues
-- **Security / 安全报告**: See [SECURITY.md](./SECURITY.md) — report vulnerabilities privately
+- **Security / 安全报告**: `security@fnbapp.net` or GitHub Security Advisories — see [SECURITY.md](./SECURITY.md)
 - **Email / 联系邮箱**: `yao@fnbapp.net`
 - **Maintainer / 维护者**: [FNB2026 on GitHub](https://github.com/FNB2026)
 
@@ -137,23 +126,21 @@ full license texts.
 
 ---
 
-<h2 id="中文">中文</h2>
+## FNB Open 中文
 
 <p align="center">
   <a href="#fnb-open">English</a> | <b>中文</b>
 </p>
 
-# FNB Open
+FNB 正在构建**面向后平台 AI 时代的本地优先关系与记忆操作系统**；在底层开放协议维度，它定义了一块以个体为主权边界的**个人主权计算平台（Personal Sovereign Computing Platform）**。
 
-FNB 正在探索**面向后平台 AI 时代的本地优先关系与记忆操作系统**。
+设计聚焦于由参与者治理的关系、可溯源的记忆，以及可由人审阅和修正的 AI 推断。
 
-设计聚焦于由参与者治理的关系、有来源的记忆，以及可由人审阅和修正的 AI 推断。
+本仓库包含公开发布的项目宪法、宣言、领域模型、协议规范、一致性校验工具、合成样本和社区治理文档。
 
-本仓库包含公开发布的宣言、领域模型、协议制品、合成样本和社区治理文档。
+**官方产品仍在真机验证中。** 官方产品实现保持私有，直到安全、隐私和 Beta 就绪门禁全部通过。公开协议证据见[预览状态与验证说明](./docs/protocol-preview-status.md)。
 
-**官方产品仍在研发与验证中。** 官方产品实现保持私有，直到安全、隐私和 Beta 就绪门禁全部通过。公开协议证据见[预览状态与验证说明](./docs/protocol-preview-status.md)。
-
-> **当前阶段**：研发重心聚焦于双端真机（iOS / Android）日常自用闭环；跨平台桌面节点启动器（Mac / Windows / Linux）已通过 [fnbapp.net](https://www.fnbapp.net/#downloads) 开放 v0.3.6 公开下载，移动端仍处于真机验证阶段。公开协议保持 `v0.1.0-preview.1` 冻结，暂不扩张新协议面。
+> **当前阶段**：研发重心聚焦于双端真机（iOS / Android）与旧手机节点（Pocket Node）日常自用闭环；跨平台桌面节点启动器（macOS / Windows / Linux）与 1:1 移动客户端在线体验已开放至 [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) 与 [fnbapp.net/demo](https://www.fnbapp.net/demo/)。已冻结的 `v0.1.0-preview.1` 与 `object-exchange-v1.0.0-preview.1` 协议字节保持完全不变，同时在 `specs/v0.2/` 开启了非冻结 `v0.2` 草案讨论（`RFC-0005`、`RFC-0006`）。
 
 ---
 
@@ -197,44 +184,33 @@ FNB 相信：
 ## 当前公开边界
 
 ### 现已公开
-- [《FNB 项目宪法》](./CONSTITUTION.md)（最高位阶不可变原则）与[《FNB 宣言》](./MANIFESTO.zh-CN.md)
-- 公开下载：[FNB Node Launcher v0.3.6](https://www.fnbapp.net/#downloads)（macOS / Windows / Linux）与[在线交互体验](https://www.fnbapp.net/demo/)
-- 领域模型文档
-- 协议 RFC（RFC-0001~0004 已接受；[RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) 与 [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md) `v0.2` 草案骨架）
-- JSON Schema v0.1，已冻结于不可变标签 `v0.1.0-preview.1`
-- 该冻结版本的逐字节 SHA-256 schema 摘要清单
-- HTTP 对象交换 OpenAPI 契约预览（`specs/openapi/object-exchange`）
-- 协议级 TypeScript SDK 源码（`sdk/typescript`，处于发布准备阶段，尚未公开发版）
-- 端到端及其他合成协议示例
-- 可执行的 v0.1 一致性夹具与 CI 校验
-- 独立一致性运行器与兼容性报告格式
-- 由协议生成的、仅含声明的 TypeScript 类型绑定
+- [《FNB 项目宪法》](./CONSTITUTION.md)（[English](./CONSTITUTION.en.md)）与[《FNB 宣言》](./MANIFESTO.zh-CN.md)（[English](./MANIFESTO.en.md)）
+- 公开下载：[FNB Node Launcher](https://www.fnbapp.net/#downloads)（macOS / Windows / Linux）与[在线交互体验](https://www.fnbapp.net/demo/)
+- 领域模型、自托管部署与开发者指南（`docs/`）
+- 已接受协议 RFC（`RFC-0001~0004`）与非冻结 `v0.2` 草案（[RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md)、[RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md)、[`specs/v0.2/`](./specs/v0.2/README.md)）
+- JSON Schema v0.1，已冻结于不可变标签 `v0.1.0-preview.1` 及逐字节 SHA-256 摘要清单
+- HTTP 对象交换 OpenAPI 契约（`specs/openapi/object-exchange/v1/`）与 [GitHub 预发行版 `object-exchange-v1.0.0-preview.1`](https://github.com/FNB2026/fnb-open/releases/tag/object-exchange-v1.0.0-preview.1)
+- 本地对象交换合成数据 Mock 工具（`tools/object-exchange-mock.py`）
+- 协议级 TypeScript SDK 源码（`sdk/typescript/`，处于发布准备阶段，尚未公开发版至 npm）
+- 可执行的 v0.1 一致性夹具、独立一致性运行器、兼容性报告格式、纯声明 TypeScript 绑定与 adapter contract 1.0
 - 可由「场景 + seed」复现的确定性合成测试世界
-- 通过 adapter contract 1.0 验证第三方实现的一致性
-- 社区治理
+- 社区治理文档
 
 ### 计划后续公开（Phase 2+）
-- 更多 JSON Schema 定义与一致性规则
+- RFC-0005 与 RFC-0006 对应的 `v0.2` 黑盒一致性夹具
 - TypeScript SDK 正式预览发版（源码已在仓内，待授权发布）
-- Go SDK
-- Mock 服务器
+- Go SDK 预览版
 - 插件启动模板
-- 下一阶段协议 RFC（例如多节点同步与多边关系边界模型，待真机自用稳定后推进）
+- 下一阶段协议 RFC（待真机实证沉淀后推进：Gate I 主权身份与 `SignedEndpointRecord`、签名更新清单、Gate F 跨主权联邦与盲信箱）
 
 ### Beta 就绪前不公开
-- 官方后端实现
-- 官方移动端应用
-- 官方 Web 控制台
-- 认证内部实现
-- Worker 凭据内部实现
+- 官方后端、移动端应用与 Web 控制台实现
+- 认证内部实现与 Worker 凭据内部实现
 - 生产存储和账本逻辑
-- 真实用户数据流水线
-- 真实部署脚本
+- 真实用户数据流水线与私有部署脚本
 
 ### 永不公开
-- 真实用户数据
-- 真实聊天记录、照片、录音
-- 真实关系图谱
+- 真实用户数据（聊天记录、照片、录音、关系图谱）
 - 私钥或生产密钥
 - 私有基础设施拓扑
 
@@ -242,16 +218,18 @@ FNB 相信：
 
 | 阶段 | 目标 | 状态 |
 |------|------|------|
-| Phase 1 | 公开发布宣言和领域模型 | 🟢 当前 |
-| Phase 2 | 协议规范和 SDK 预览 | 🟡 进行中 |
-| Phase 3 | 选择性开放工程模块 | 📋 未来 |
-| Phase 4 | Beta 后评估完整源码开放 | 📋 未来 |
+| Phase 1 | 公开发布宪法、宣言和领域模型 | ✅ 已完成 |
+| Phase 2 | 协议规范（`v0.1` 冻结、`object-exchange` 预发布、`v0.2` 草案）与 SDK 预览 | 🟡 进行中 |
+| Phase 3 | 插件与 MCP 生态预览 | 📋 规划中 |
+| Phase 4 | 选择性开放工程模块与 Beta 后源码开放评估 | 📋 未来 |
 
 ## 联系我们
 
+- **官方网站**: [www.fnbapp.net](https://www.fnbapp.net/)
 - **社区讨论**: [GitHub Discussions](https://github.com/FNB2026/fnb-open/discussions) — 哲学讨论、协议提案、问答
 - **问题反馈**: [GitHub Issues](https://github.com/FNB2026/fnb-open/issues) — Bug 报告、文档问题
-- **安全报告**: 参见 [SECURITY.md](./SECURITY.md) — 私密提交漏洞
+- **安全报告**: `security@fnbapp.net` 或 GitHub Security Advisories — 参见 [SECURITY.md](./SECURITY.md)
+- **联系邮箱**: `yao@fnbapp.net`
 - **维护者**: [FNB2026 on GitHub](https://github.com/FNB2026)
 
 ## 许可证

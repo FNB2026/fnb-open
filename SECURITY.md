@@ -7,7 +7,7 @@
 Report vulnerabilities privately via one of the following channels:
 
 1. **GitHub Security Advisory** — navigate to the repository's "Security" tab and click "Report a vulnerability"
-2. **Contact the project maintainer directly** — via the contact information available in the commit history or repository profile
+2. **Security Email** — send an encrypted or plain-text report to **`security@fnbapp.net`** (dedicated public security inbox; do not include real personal data)
 
 ### What to include
 
@@ -105,8 +105,7 @@ Plugins must NOT:
 
 This security policy covers:
 
-- The `FNB2026/fnb-open` public showcase repository
-- The `FNB2026/fnb-protocol` protocol and SDK repository
+- The `FNB2026/fnb-open` public protocol, schemas, conformance tooling, and SDK preview repository
 - Future selectively released engineering modules
 
 It does **not** cover the private official implementation repository. Security

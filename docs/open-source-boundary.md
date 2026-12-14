@@ -7,15 +7,22 @@ release.
 
 ## Public Now
 
-- Manifesto (EN + ZH)
-- Domain model documentation
-- Protocol RFCs together with their public review and Steward decision record
-  (RFC-0001, RFC-0002, and RFC-0003 Accepted)
+- [FNB Constitution](../CONSTITUTION.en.md) ([中文](../CONSTITUTION.md)) and Manifesto (EN + ZH)
+- Public desktop downloads ([fnbapp.net/#downloads](https://www.fnbapp.net/#downloads)) and 1:1 interactive web demo ([fnbapp.net/demo](https://www.fnbapp.net/demo/))
+- Domain model, self-hosting, and operator documentation (`docs/`)
+- Accepted Protocol RFCs together with their public review and Steward decision
+  records (RFC-0001, RFC-0002, RFC-0003, and RFC-0004 Accepted)
+- Unfrozen `v0.2` Draft RFCs and draft schemas (RFC-0005, RFC-0006, and
+  `specs/v0.2/`)
 - Synthetic examples (no real data)
 - Community governance (CoC, Contributing, Governance, Security)
 - Public roadmap
 - Implementation-neutral JSON Schemas frozen at the immutable
   `v0.1.0-preview.1` tag, plus their byte-exact SHA-256 digest manifest
+- HTTP Object Exchange OpenAPI preview (`specs/openapi/object-exchange/v1/`)
+  and GitHub Pre-release `object-exchange-v1.0.0-preview.1`
+- Local synthetic Object Exchange Mock tool (`tools/object-exchange-mock.py`)
+- Protocol-level TypeScript SDK source (`sdk/typescript/`, unpublished)
 - Synthetic end-to-end protocol chains
 - Public conformance fixtures, an independent conformance runner, and the
   machine-readable compatibility-report format
@@ -26,13 +33,14 @@ release.
 
 ## Planned Public Later (Phase 2+)
 
-- Additional JSON Schema definitions and versioned conformance rules
-- OpenAPI preview (public API surface only)
-- TypeScript SDK
-- Go SDK
-- Mock server with synthetic data
+- `v0.2` black-box conformance fixtures for RFC-0005 and RFC-0006
+- Published TypeScript SDK preview package (source in repo, pending release
+  authorization)
+- Go SDK preview
 - Synthetic importer
-- Plugin starter
+- Plugin starter templates
+- Next-stage protocol RFCs (Gate I sovereign identity & `SignedEndpointRecord`,
+  signed update manifests, Gate F federation & blind mailbox)
 
 ## Not Public Before Beta Readiness
 
