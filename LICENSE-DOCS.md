@@ -29,4 +29,4 @@ FNB documents define a philosophical position on data sovereignty, AI ethics, an
 
 ## Note on Code License
 
-Source code in separate repositories (fnb-protocol, SDKs, engineering modules) uses **Apache 2.0** or **AGPL v3** as stated per repository.
+Source code in separate modules or repositories (protocol schemas/tools in `fnb-open`, SDKs, and future engineering modules) uses **Apache 2.0** or **AGPL v3** as stated per repository or directory.

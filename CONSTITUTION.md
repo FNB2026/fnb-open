@@ -1,5 +1,9 @@
 # FNB 项目宪法（CONSTITUTION）
 
+<p align="center">
+  <a href="./CONSTITUTION.en.md">English</a> | <b>中文</b>
+</p>
+
 > **位阶声明**：本文是 FNB 项目（私有主仓、公开协议仓 `fnb-open`、官方客户端、节点内核与未来生态实现）的**最高位阶约束文件**。所有协议规范（RFC）、工程架构、AI 模型调用、插件/MCP 沙盒、商业模式与社区治理，均不得与本宪法相抵触。
 
 ## 序言：为何存在

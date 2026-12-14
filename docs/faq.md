@@ -2,42 +2,48 @@
 
 ## Is FNB production-ready?
 
-Not yet. FNB is in Alpha / internal testing. The domain model is well-defined and the backend is functional, but the mobile app and web console are still under active development.
+FNB is currently in real-device daily validation across iOS, Android, and Pocket Node (old Android phone server). Cross-platform desktop node installers (macOS / Windows / Linux) and a 1:1 interactive mobile web demo are already publicly available at [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). The public protocol has frozen `v0.1.0-preview.1` and pre-released `object-exchange-v1.0.0-preview.1`, while `v0.2` drafts (`RFC-0005`, `RFC-0006`) are open for review.
 
 ## Is FNB a blockchain project?
 
-No. FNB is a local-first personal memory operating system. It does not require blockchain, tokens, mining, or any Web3 infrastructure. While it may incorporate cryptographic signatures and integrity verification, these do not depend on a blockchain.
+No. FNB is a local-first personal memory and relationship operating system. It does not require blockchain, tokens, mining, or any Web3 infrastructure. While it uses cryptographic signatures (Ed25519), content addressing (SHA-256), and per-user envelope encryption, none of these depend on a blockchain.
 
 ## How is FNB different from a notes app?
 
-Notes apps treat memories as static text. FNB treats memories as structured, source-tracked, relationship-aware domain objects with full audit and AI explainability. Memories have sources, evidence, confidence scores, and lifecycle states that notes apps don't support.
+Notes apps treat memories as static text. FNB treats memories as structured, source-tracked, relationship-aware domain objects with full audit and AI explainability. Memories carry traceable sources, confidence scores, permission snapshots, and lifecycle states that notes apps do not support—while still offering a human-readable Markdown + YAML frontmatter escape hatch (`RFC-0006`).
 
 ## How is FNB different from a CRM?
 
-CRMs are designed for businesses to manage customer relationships. FNB is designed for individuals to manage their personal relationships. FNB focuses on evidence-backed relationship models, user-governed connections, and AI-assisted relationship discovery — not sales pipelines or contact scoring.
+CRMs are designed for businesses to manage sales pipelines. FNB is designed around sovereign personal and trusted-circle relationships, focusing on verifiable provenance, user-governed connections, and explainable AI assistance—never contact scoring or social credit ratings.
+
+## Can external AI tools (like Claude, Cursor, or local agents) read my FNB node?
+
+Yes—through the scoped, revocable MCP Personal Memory Profile proposed in [RFC-0005](../rfcs/0005-mcp-personal-memory-profile.md). External agents are constrained by capability scope, privacy ceiling, domain filters, a non-bypassable outbound privacy gate (stealth by default for both personal and enterprise confidentiality), and mandatory structured audit logs.
+
+## Can I migrate off a hosted or shared node and delete my data?
+
+Yes. [RFC-0006](../rfcs/0006-portable-personal-memory-bundle.md) defines an owner-scoped Portable Personal Memory Bundle with per-user DEK re-wrapping and cryptographic erasure (crypto-shredding), so you can move to your own NAS, desktop, or Pocket Node with zero vendor lock-in and cryptographic proof that the former host can no longer decrypt your private records.
 
 ## Will FNB have a token or cryptocurrency?
 
-No. FNB Credit (if implemented) would be a local accounting mechanism for usage tracking, not a tradable asset or investment vehicle.
+No. FNB explicitly forbids financializing relationships or turning FNB Credit into any tradable or speculative asset (see [CONSTITUTION.en.md](../CONSTITUTION.en.md)).
 
 ## Can I contribute?
 
-Yes! See [CONTRIBUTING.md](../CONTRIBUTING.md) for guidelines. We welcome documentation, synthetic examples, protocol discussions, and privacy reviews.
+Yes! See [CONTRIBUTING.md](../CONTRIBUTING.md) for guidelines. We welcome documentation, synthetic examples, protocol discussions, conformance implementations, and privacy/security reviews.
 
 ## Does FNB use my data for AI training?
 
-Not without your explicit consent. FNB's permission model has a specific "training" action that you must grant before any data is used for model training.
+Never by default. FNB's permission model strictly separates retrieval from training—authorizing personal search or synthesis never grants consent to train models.
 
 ## Can I run FNB fully offline?
 
-Eventually yes. The architecture is local-first, and offline-capable operation is a design goal. The current Alpha requires a local server for development.
+Yes. The architecture is local-first: you can run a self-hosted FNB Node on a desktop (zero-Docker SQLite mode), NAS (Docker), or repurposed Android phone (Pocket Node) on your local network with local ASR and local LLMs, with zero mandatory cloud dependency.
 
 ## What license does FNB use?
 
 - Documents: CC BY-NC-SA 4.0
-- Protocol/SDK repos: Apache 2.0
+- Protocol schemas, conformance fixtures, validation tools, and SDK previews: Apache 2.0
 - Official implementation (future public modules): AGPL v3
 
-The current `fnb-open` repository is a public documentation and protocol-draft
-repository. Because the documentation license includes a non-commercial term, it
-should not be described as an OSI open-source code release.
+See [LICENSE](../LICENSE) for the exact path-based license matrix.

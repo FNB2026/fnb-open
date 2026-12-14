@@ -1,6 +1,6 @@
 # FNB Public Roadmap
 
-> **Current Stage Alignment:** `v0.1.0-preview.1` remains frozen while primary engineering focuses on iOS/Android real-device daily validation and internal macOS/Windows/Linux desktop node launcher release validation (no public installers yet). New protocol RFCs will be introduced only after field validation settles.
+> **Current Stage Alignment:** `v0.1.0-preview.1` and `object-exchange-v1.0.0-preview.1` remain frozen byte-for-byte while primary engineering focuses on iOS/Android/Pocket Node real-device daily validation. Public desktop node launcher downloads and a 1:1 interactive web demo are live at [fnbapp.net](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). Unfrozen `v0.2` draft RFCs (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review without altering any `v0.1` frozen bytes.
 
 ## Phase 1: Public Manifesto and Domain Model 🟢
 
@@ -36,7 +36,7 @@
 - [x] Accept RFC-0004 (Protocol Object Exchange Transport Binding, 2026-10-09)
 - [x] Provide the accepted RFC-0004 Object Exchange OpenAPI contract and
       `object-exchange-v1.0.0-preview.1` tag with digests in repo
-- [ ] Publish the OpenAPI preview GitHub Release page and announcement
+- [x] Publish the OpenAPI preview GitHub Pre-release ([`object-exchange-v1.0.0-preview.1`](https://github.com/FNB2026/fnb-open/releases/tag/object-exchange-v1.0.0-preview.1))
 - [x] Implement TypeScript Object Exchange SDK source and release-preparation
       tooling (unpublished)
 - [ ] Publish TypeScript SDK preview package after publication authorization

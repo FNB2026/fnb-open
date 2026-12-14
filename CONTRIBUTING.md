@@ -5,7 +5,8 @@ Thank you for your interest in FNB.
 FNB is not just a software project. It is a **local-first relationship and memory operating system protocol** centered on data sovereignty, explainable AI, and user-governed relationships.
 
 Before contributing, please read:
-- [MANIFESTO.zh-CN.md](./MANIFESTO.zh-CN.md) — understand the philosophy
+- [CONSTITUTION.en.md](./CONSTITUTION.en.md) / [CONSTITUTION.md](./CONSTITUTION.md) — highest-order immutable principles
+- [MANIFESTO.en.md](./MANIFESTO.en.md) / [MANIFESTO.zh-CN.md](./MANIFESTO.zh-CN.md) — understand the philosophy
 - [docs/open-source-boundary.md](./docs/open-source-boundary.md) — understand what is and isn't public
 - [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) — community guidelines
 
@@ -128,7 +129,7 @@ If your change affects any of these, it must be explicitly documented in the PR 
 
 - **GitHub Discussions**: General Q&A, philosophy, feature ideas
 - **GitHub Issues**: Bug reports, documentation issues
-- **Security Advisories**: Private vulnerability reports only (see [SECURITY.md](./SECURITY.md))
+- **Security Reports**: `security@fnbapp.net` or GitHub Security Advisories — private vulnerability reports only (see [SECURITY.md](./SECURITY.md))
 
 ---
 

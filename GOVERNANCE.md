@@ -1,5 +1,9 @@
 # FNB Governance
 
+> **Constitutional Precedence:** All governance processes in this document are
+> strictly subordinate to the highest-order [FNB Constitution](./CONSTITUTION.en.md)
+> ([中文](./CONSTITUTION.md)).
+
 This document describes the governance model of the FNB public documentation,
 protocol, and future source-code ecosystem.
 
@@ -36,14 +40,16 @@ These powers are not for arbitrary use — they exist to **protect the project's
 
 ## Current Governance
 
-As of 2026-07-13, FNB Open is steward-led:
+As of 2026-12-14, FNB Open is steward-led:
 
 - `@FNB2026` is the sole CODEOWNER and active maintainer.
 - No separate Core Maintainer, Protocol Maintainer, SDK Maintainer, Security
   Reviewer, Plugin Reviewer, or Community Moderator role has yet been appointed.
-- Pull requests require the public repository check and conversation resolution,
-  but independent approval is not yet a branch-protection requirement.
-- Protocol decisions still use public RFC discussion windows; an external review
+- The `main` branch is protected: pull requests must pass all required CI
+  checks (`Validate public artifacts`, `Verify TypeScript SDK Draft`, and
+  `Type-check generated protocol bindings`) and conversation resolution before
+  merge.
+- Protocol decisions use public RFC discussion windows; an external review
   should be recorded before this repository claims stable compatibility review.
 
 The following hierarchy is the planned structure as the contributor community
@@ -100,7 +106,7 @@ Permissions: Discussions, doc PRs, RFC comments
 ### Type B: Protocol Contributors
 
 Contributions: Schema design, OpenAPI drafts, type definitions, conformance tests
-Permissions: `fnb-protocol` PRs, RFC proposals
+Permissions: `fnb-open` (`specs/`, `rfcs/`, `tests/conformance/`) PRs, RFC proposals
 
 ### Type C: Engineering Contributors
 

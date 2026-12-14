@@ -28,6 +28,16 @@ All documents under `fnb-open/docs/` are maintained for external users, self-hos
 
 ## Protocol, Governance & Boundaries
 
+- [FNB Constitution (EN)](../CONSTITUTION.en.md) / [FNB 项目宪法（中文）](../CONSTITUTION.md)
 - [Open-Source Boundary](./open-source-boundary.md)
 - [Protocol Preview Status](./protocol-preview-status.md)
+- [Unfrozen v0.2 Draft Schemas (`specs/v0.2/`)](../specs/v0.2/README.md)
+- [TypeScript Object Exchange SDK (Preview Source)](../sdk/typescript/README.md)
 - [Public Documentation Sanitization Spec](./PUBLIC-DOCS-SANITIZATION-SPEC.md)
+
+## TypeScript SDK Preview Design & Review Archive
+
+- [SDK Implementation Status](./typescript-sdk-implementation-status.md)
+- [SDK Preview Plan](./typescript-sdk-preview-plan.md) & [Preview Decisions](./typescript-sdk-preview-decisions.md)
+- [SDK Release Boundary Plan](./typescript-sdk-release-boundary-plan.md) & [Boundary Decisions](./typescript-sdk-release-boundary-decisions.md)
+- [SDK Review Evidence](./typescript-sdk-review-evidence.md) & [Release Runbook](./release/sdk-preview-release-runbook.md)

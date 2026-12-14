@@ -83,16 +83,23 @@ Met since, without changing any frozen byte:
   scenario and a seed, instead of needing real data
 - Let a third party's implementation, in any language, be judged by the official
   runner through adapter contract 1.0
-- Accept RFC-0004 and provide its [Object Exchange OpenAPI preview](../specs/openapi/object-exchange/v1/README.md)
+- Accept RFC-0004 and provide its [Object Exchange OpenAPI preview](../specs/openapi/object-exchange/v1/README.md),
+  [GitHub Pre-release `object-exchange-v1.0.0-preview.1`](https://github.com/FNB2026/fnb-open/releases/tag/object-exchange-v1.0.0-preview.1),
   and [local synthetic Mock](../tools/object-exchange-mock.md)
 - Implement the [TypeScript Object Exchange SDK source](../sdk/typescript/README.md)
   and release-preparation tooling without publishing it
+- Publish the highest-order [FNB Constitution](../CONSTITUTION.en.md) ([中文](../CONSTITUTION.md))
+  and open unfrozen `v0.2` draft discussions under [`specs/v0.2/`](../specs/v0.2/README.md)
+  ([RFC-0005](../rfcs/0005-mcp-personal-memory-profile.md) and
+  [RFC-0006](../rfcs/0006-portable-personal-memory-bundle.md)) without altering
+  any frozen `v0.1.0-preview.1` bytes
 
 Still open:
 
 1. Keep schema, example, cross-reference, and negative-fixture validation green
    (a continuing gate rather than a one-time milestone)
-2. Publish the OpenAPI preview GitHub Release page and announcement
+2. Add black-box conformance fixtures for `v0.2` drafts (RFC-0005 and RFC-0006)
+   before freezing any `v0.2` preview tag
 3. Publish the TypeScript SDK preview only after explicit publication authorization
    and the [release runbook](./release/sdk-preview-release-runbook.md) gates
 4. Consider additional SDK languages separately; keep transport surfaces based
