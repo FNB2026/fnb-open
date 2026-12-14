@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/FNB2026/fnb-open/main/specs/v0.2/portable-memory-bundle-manifest.schema.json",
+  "title": "PortableMemoryBundleManifest",
+  "description": "Deterministic integrity manifest for an owner-scoped single-actor Portable Personal Memory Bundle (RFC-0006).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "bundle_format_version",
+    "protocol_version",
+    "owner_authority_fp",
+    "exported_at",
+    "encryption_mode",
+    "object_counts",
+    "asset_digests",
+    "manifest_digest"
+  ],
+  "properties": {
+    "bundle_format_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protocol_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner_authority_fp": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exported_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "encryption_mode": {
+      "type": "string",
+      "enum": [
+        "plaintext_in_transit_envelope",
+        "per_user_dek_wrapped"
+      ]
+    },
+    "object_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "asset_digests": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-f0-9]{64}$": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "manifest_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "includes_markdown_escape_hatch": {
+      "type": "boolean"
+    },
+    "external_asset_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sha256",
+          "byte_length",
+          "relative_path",
+          "read_only_required"
+        ],
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "byte_length": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "relative_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "read_only_required": {
+            "type": "boolean",
+            "const": true
+          }
+        }
+      }
+    }
+  }
+}

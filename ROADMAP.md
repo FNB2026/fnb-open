@@ -42,6 +42,9 @@
 - [ ] Publish TypeScript SDK preview package after publication authorization
 - [ ] Publish Go SDK preview
 - [x] Provide a local Object Exchange Mock development tool with synthetic data
+- [x] Publish highest-order [FNB Constitution](./CONSTITUTION.md) in `fnb-open`
+- [x] Draft `v0.2` protocol spearhead skeletons (without altering frozen `v0.1.0-preview.1` bytes): [RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) (MCP Personal Memory Profile) & [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md) (Portable Personal Memory Bundle & Cryptographic Erasure)
+- [ ] Advance `v0.2` P1/P2 protocol RFCs after field validation: Gate I Sovereign Identity & `SignedEndpointRecord` (RFC-0007), Signed Update Manifest (RFC-0008), Gate F Federation & Blind Mailbox (RFC-0009), Device-Signed Hash DAG / `ModerationLabel` / Micro-PoW (RFC-0010)
 
 ## Phase 3: Plugin Ecosystem Preview 📋
 

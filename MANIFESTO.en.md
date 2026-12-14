@@ -20,7 +20,9 @@ Beneath that lies a deeper question of ownership. The time you share with family
 
 People do not form relationships to feed a timeline. Information has meaning *because* real relationships exist: an ordinary sentence matters because it came from someone you trust; a photo is worth keeping because it belongs to a shared moment; a place becomes a memory because something real happened there.
 
-FNB is building a **local-first, distributed relationship and memory operating system for the post-platform AI era**. It is not another social feed, not another generic note-taking app, and not a machine for generating cheap stranger connections.
+FNB is building a **local-first, distributed relationship and memory operating system for the post-platform AI era**—and at the open protocol and engineering layer, a **Personal Sovereign Computing Platform** bounded around the individual. It is not another social feed, not another generic note-taking app, and not a machine for generating cheap stranger connections.
+
+**Large models represent the macro-corpus of humanity, converging toward a statistical average; an individual's true digital wealth is the personal increment of insight, experience, and relationships distilled after using intelligence to navigate real life. Models converge toward all of humanity; FNB settles toward the individual—models and interfaces are replaceable amplifiers, while your personal node is the permanent vessel of your life's increment. What the AI era lacks is not another clever cloud chatbox, but a computing substrate that belongs to the person.**
 
 It exists to answer seven plain human questions:
 

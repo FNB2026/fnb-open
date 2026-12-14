@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/FNB2026/fnb-open/main/specs/v0.2/erasure-tombstone.schema.json",
+  "title": "ErasureTombstone",
+  "description": "A data-minimized cryptographic erasure or migration completion tombstone extending v0.1 AuditTombstone semantics (RFC-0006). Strictly excludes PII, titles, excerpts, blocklist terms, or recoverable key material.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "audit_id",
+    "action",
+    "target_type",
+    "subject_ref_hash",
+    "dek_shredded",
+    "derived_index_purged",
+    "outcome",
+    "occurred_on",
+    "retention_basis"
+  ],
+  "properties": {
+    "audit_id": {
+      "type": "string",
+      "pattern": "^fnb_audit_[a-zA-Z0-9_-]+$"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "crypto_shred",
+        "actor_migrated"
+      ]
+    },
+    "target_type": {
+      "type": "string",
+      "const": "actor_domain"
+    },
+    "subject_ref_hash": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "dek_shredded": {
+      "type": "boolean",
+      "const": true
+    },
+    "derived_index_purged": {
+      "type": "boolean",
+      "const": true
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "denied",
+        "failed"
+      ]
+    },
+    "occurred_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "retention_basis": {
+      "type": "string",
+      "enum": [
+        "anti_resurrection_marker",
+        "statutory_obligation",
+        "active_security_incident",
+        "active_dispute"
+      ]
+    },
+    "purge_after": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

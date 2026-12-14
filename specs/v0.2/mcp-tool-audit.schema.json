@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/FNB2026/fnb-open/main/specs/v0.2/mcp-tool-audit.schema.json",
+  "title": "MCPToolAudit",
+  "description": "Mandatory fail-closed structured audit record emitted for every MCP tools/call invocation (RFC-0005). Strictly excludes bearer token plaintext, blocklist terms, and withheld content summaries.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "audit_id",
+    "action",
+    "grant_id",
+    "grant_label",
+    "tool",
+    "returned_count",
+    "filtered_count",
+    "outcome",
+    "occurred_at"
+  ],
+  "properties": {
+    "audit_id": {
+      "type": "string",
+      "pattern": "^fnb_audit_[a-zA-Z0-9_-]+$"
+    },
+    "action": {
+      "type": "string",
+      "const": "mcp.tool.called"
+    },
+    "grant_id": {
+      "type": "string",
+      "pattern": "^fnb_grant_[a-zA-Z0-9_-]+$"
+    },
+    "grant_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tool": {
+      "type": "string",
+      "enum": [
+        "search_memories",
+        "list_recent_memories",
+        "get_block_context",
+        "propose_memory_candidate",
+        "propose_inference",
+        "write_scoped_memory"
+      ]
+    },
+    "returned_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "filtered_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "denied",
+        "failed"
+      ]
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
