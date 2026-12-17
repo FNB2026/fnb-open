@@ -8,7 +8,7 @@ FNB supports a plugin ecosystem for extending functionality. This policy defines
 
 | Category | Examples |
 |----------|----------|
-| Import | WeChat, Telegram, Markdown, photo import |
+| Import | Third-party chat archives, Markdown, photo import |
 | AI | OCR, ASR, captioning, summarization, relationship inference |
 | Storage | Local FS, NAS, S3, MinIO, WebDAV |
 | Visualization | Timeline, graph view, block board, relationship map |

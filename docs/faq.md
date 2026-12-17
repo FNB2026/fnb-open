@@ -16,7 +16,7 @@ Notes apps treat memories as static text. FNB treats memories as structured, sou
 
 CRMs are designed for businesses to manage sales pipelines. FNB is designed around sovereign personal and trusted-circle relationships, focusing on verifiable provenance, user-governed connections, and explainable AI assistance—never contact scoring or social credit ratings.
 
-## Can external AI tools (like Claude, Cursor, or local agents) read my FNB node?
+## Can external AI clients (such as desktop AI assistants, coding tools, or local agents) read my FNB node?
 
 Yes—through the scoped, revocable MCP Personal Memory Profile proposed in [RFC-0005](../rfcs/0005-mcp-personal-memory-profile.md). External agents are constrained by capability scope, privacy ceiling, domain filters, a non-bypassable outbound privacy gate (stealth by default for both personal and enterprise confidentiality), and mandatory structured audit logs.
 

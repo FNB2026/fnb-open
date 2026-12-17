@@ -16,6 +16,8 @@ post-platform AI era**.
 Its design centers on relationships governed by their participants, memories with
 traceable sources, and AI inferences that people can review and correct.
 
+Rather than leaving personal knowledge trapped in static files or handing chat context over to opaque cloud assistants, your local FNB node keeps memory alive—enforcing your privacy boundaries locally while collaborating with external AI agents, MCP clients, CLIs, and cloud models on your terms.
+
 This repository contains the public manifesto, domain model, protocol artifacts, synthetic examples, and community governance documents.
 
 **The official product is in development and validation.** Its implementation remains private until the security, privacy, and beta readiness gates are complete. Public protocol evidence is available in the [preview status and verification notes](./docs/protocol-preview-status.md).
@@ -42,7 +44,7 @@ FNB is built on the belief that:
 - Not a CRM
 - Not a blockchain speculation project
 - Not a data-harvesting AI assistant
-- Not the "next WeChat" or "next Notion"
+- Not a clone of any existing messenger or cloud workspace
 
 ## Core Concepts
 
@@ -136,6 +138,8 @@ FNB 正在构建**面向后平台 AI 时代的本地优先关系与记忆操作�
 
 设计聚焦于由参与者治理的关系、可溯源的记忆，以及可由人审阅和修正的 AI 推断。
 
+它不把个人知识困在静态文件夹里，也不把聊天上下文交给黑箱云端助手；而是让本地节点持续消化日常对话与记录，由本机记住并执行主人的隐私边界，再按需通过开放协议与外部 Agent、MCP、CLI 及云端大模型安全协作。
+
 本仓库包含公开发布的项目宪法、宣言、领域模型、协议规范、一致性校验工具、合成样本和社区治理文档。
 
 **官方产品仍在真机验证中。** 官方产品实现保持私有，直到安全、隐私和 Beta 就绪门禁全部通过。公开协议证据见[预览状态与验证说明](./docs/protocol-preview-status.md)。
@@ -162,7 +166,7 @@ FNB 相信：
 - 不是 CRM
 - 不是区块链投机项目
 - 不是数据收割型 AI 助手
-- 不是"下一个微信"或"下一个 Notion"
+- 不是现有即时通讯软件或云端笔记工具的复制品
 
 ## 核心概念
 

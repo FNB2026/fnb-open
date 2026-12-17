@@ -8,7 +8,7 @@ Every Memory must have a traceable source:
 
 | Source Type | Examples |
 |-------------|----------|
-| Imported chat | WeChat, Telegram, WhatsApp exports |
+| Imported chat | Third-party messenger and chat archive exports |
 | Direct message | IM messages within FNB |
 | Photo / media | Camera roll, album imports |
 | Voice / audio | Voice messages, recordings, transcripts |
