@@ -24,6 +24,8 @@ FNB is building a **local-first, distributed relationship and memory operating s
 
 **Large models represent the macro-corpus of humanity, converging toward a statistical average; an individual's true digital wealth is the personal increment of insight, experience, and relationships distilled after using intelligence to navigate real life. Models converge toward all of humanity; FNB settles toward the individual—models and interfaces are replaceable amplifiers, while your personal node is the permanent vessel of your life's increment. What the AI era lacks is not another clever cloud chatbox, but a computing substrate that belongs to the person.**
 
+Traditional personal knowledge bases are mostly static folders of local files that go quiet the moment you close them. FNB gives personal memory a living metabolism. By connecting everyday conversations, voice notes, and photos to lightweight local AI running on your own hardware, even modest models can continuously digest scattered context into traceable, human-confirmed living memory. This is the core of **digital life sovereignty**: your node remembers and enforces your privacy boundaries on its own, then collaborates with external agents, MCP clients, CLIs, and cloud models through open protocols and handshakes—models remain interchangeable, while living memory and agency stay permanently with you.
+
 It exists to answer seven plain human questions:
 
 - Who am I, and with whom have I shared real, enduring relationships?
