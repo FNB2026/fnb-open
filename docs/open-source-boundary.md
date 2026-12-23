@@ -65,3 +65,10 @@ release.
 - Production secrets, API keys, or tokens
 - Private infrastructure topology or network maps
 - Internal review documents with real data references
+
+## Open Protocol & Sustainable Commercial Boundary
+
+FNB separates **user sovereignty** from **commercial sustainability** by design:
+
+- **Permanently Open & Portable**: Core data schemas, object exchange contracts, and export formats are open. Users retain 100% unconditional data portability and can run a complete local node with their own open-source local models indefinitely without vendor lock-in.
+- **Transparent Commercial Layer**: Sustainable project revenue comes strictly from optional, value-added offerings—such as fine-tuned official local memory engines (RLM), zero-ops encrypted cloud disaster recovery (DR), and optional official hardware appliances—never from selling user data, ad targeting, or paywalling access to a user's own history.
