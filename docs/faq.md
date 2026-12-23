@@ -1,5 +1,8 @@
 # Frequently Asked Questions
 
+> **English** | [中文](./faq.zh-CN.md)
+> **Scope**: This FAQ covers product positioning, protocol boundaries, privacy & anti-abuse guardrails, and licensing. For deployment troubleshooting, stuck transcriptions, port conflicts, or worker diagnostics, see [05 · Diagnostics & Common Issues](./guide/05-diagnostics.en.md).
+
 ## Is FNB production-ready?
 
 FNB is currently in real-device daily validation across iOS, Android, and Pocket Node (old Android phone server). Cross-platform desktop node installers (macOS / Windows / Linux) and a 1:1 interactive mobile web demo are already publicly available at [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). The public protocol has frozen `v0.1.0-preview.1` and pre-released `object-exchange-v1.0.0-preview.1`, while `v0.2` drafts (`RFC-0005`, `RFC-0006`) are open for review.
