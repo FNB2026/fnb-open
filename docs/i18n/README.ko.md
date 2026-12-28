@@ -1,6 +1,7 @@
 # FNB Open (한국어)
 
-[English](../../README.md) | [简体中文](../../README.md#fnb-open-中文) | [繁體中文](./README.zh-Hant.md) | [日本語](./README.ja.md) | **한국어** | [Deutsch](./README.de.md) | [Français](./README.fr.md) | [Español](./README.es.md) | [Русский](./README.ru.md) | [العربية](./README.ar.md)
+[English](../../README.md) | [简体中文](../../README.md#fnb-open-中文) | [繁體中文](./README.zh-Hant.md) | [日本語](./README.ja.md) | **한국어** | [Deutsch](./README.de.md) | [Français](./README.fr.md) | [Español](./README.es.md) | [Русский](./README.ru.md)<br />
+[हिन्दी](./README.hi.md) | [မြန်မာဘာသာ](./README.my.md) | [Tiếng Việt](./README.vi.md) | [ภาษาไทย](./README.th.md) | [Bahasa Indonesia](./README.id.md) | [العربية](./README.ar.md) | [فارسی](./README.fa.md) | [עברית](./README.he.md)
 
 FNB는 **포스트 플랫폼 AI 시대를 위한 로컬 우선(local-first) 관계 및 기억 운영체제**를 만들고 있습니다.
 

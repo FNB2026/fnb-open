@@ -1,6 +1,7 @@
 # FNB Open (Русский)
 
-[English](../../README.md) | [简体中文](../../README.md#fnb-open-中文) | [繁體中文](./README.zh-Hant.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Deutsch](./README.de.md) | [Français](./README.fr.md) | [Español](./README.es.md) | **Русский** | [العربية](./README.ar.md)
+[English](../../README.md) | [简体中文](../../README.md#fnb-open-中文) | [繁體中文](./README.zh-Hant.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Deutsch](./README.de.md) | [Français](./README.fr.md) | [Español](./README.es.md) | **Русский**<br />
+[हिन्दी](./README.hi.md) | [မြန်မာဘာသာ](./README.my.md) | [Tiếng Việt](./README.vi.md) | [ภาษาไทย](./README.th.md) | [Bahasa Indonesia](./README.id.md) | [العربية](./README.ar.md) | [فارسی](./README.fa.md) | [עברית](./README.he.md)
 
 FNB создаёт **локально-ориентированную (local-first) операционную систему отношений и памяти для эпохи ИИ после платформ**.
 

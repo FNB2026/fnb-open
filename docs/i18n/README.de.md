@@ -1,6 +1,7 @@
 # FNB Open (Deutsch)
 
-[English](../../README.md) | [简体中文](../../README.md#fnb-open-中文) | [繁體中文](./README.zh-Hant.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | **Deutsch** | [Français](./README.fr.md) | [Español](./README.es.md) | [Русский](./README.ru.md) | [العربية](./README.ar.md)
+[English](../../README.md) | [简体中文](../../README.md#fnb-open-中文) | [繁體中文](./README.zh-Hant.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | **Deutsch** | [Français](./README.fr.md) | [Español](./README.es.md) | [Русский](./README.ru.md)<br />
+[हिन्दी](./README.hi.md) | [မြန်မာဘာသာ](./README.my.md) | [Tiếng Việt](./README.vi.md) | [ภาษาไทย](./README.th.md) | [Bahasa Indonesia](./README.id.md) | [العربية](./README.ar.md) | [فارسی](./README.fa.md) | [עברית](./README.he.md)
 
 FNB entwickelt ein **Local-First-Betriebssystem für Beziehungen und Erinnerungen im Post-Plattform-KI-Zeitalter**.
 
