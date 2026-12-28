@@ -5,7 +5,7 @@
 [![Repository Hygiene](https://github.com/FNB2026/fnb-open/actions/workflows/repository-hygiene.yml/badge.svg)](https://github.com/FNB2026/fnb-open/actions/workflows/repository-hygiene.yml)
 
 <p align="center">
-  <b>English</b> | <a href="#fnb-open-中文">中文</a>
+  <b>English</b> | <a href="#fnb-open-中文">简体中文</a> | <a href="./docs/i18n/README.zh-Hant.md">繁體中文</a> | <a href="./docs/i18n/README.ja.md">日本語</a> | <a href="./docs/i18n/README.ko.md">한국어</a> | <a href="./docs/i18n/README.de.md">Deutsch</a> | <a href="./docs/i18n/README.fr.md">Français</a> | <a href="./docs/i18n/README.es.md">Español</a> | <a href="./docs/i18n/README.ru.md">Русский</a> | <a href="./docs/i18n/README.ar.md">العربية</a>
 </p>
 
 ---
