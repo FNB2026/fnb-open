@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28",
+  "repoUrl": "https://github.com/FNB2026/fnb-open",
+  "releases": {
+    "server": "v0.3.25",
+    "mobile": "v1.0.14",
+    "nodeLauncher": "v0.3.17",
+    "pocket": "v0.3.16",
+    "pgSchema": 67,
+    "protocolFrozen": "v0.1.0-preview.1",
+    "sdkPreview": "object-exchange-v1.0.0-preview.1"
+  },
+  "docLayers": [
+    {
+      "id": "L1",
+      "name": "End-User & Website Support FAQ",
+      "repo": "fnb-site",
+      "paths": ["src/site-content.js", "public/support/index.html"],
+      "audience": "Everyday users, website visitors, app store reviewers"
+    },
+    {
+      "id": "L2",
+      "name": "Public Conceptual & Governance FAQ",
+      "repo": "fnb-open",
+      "paths": ["docs/faq.md", "docs/faq.zh-CN.md"],
+      "audience": "Technical evaluators, open-source community, security/compliance reviewers"
+    },
+    {
+      "id": "L3",
+      "name": "Operator & Developer Guides (How-to & Diagnostics)",
+      "repo": "fnb-open",
+      "paths": ["docs/guide/"],
+      "audience": "Self-hosters, home-node operators, integrators"
+    },
+    {
+      "id": "L4",
+      "name": "Protocol Contracts & Internal Engineering Truth",
+      "repo": "fnb-open + fnb",
+      "paths": ["rfcs/", "specs/", "sdk/", "fnb/docs/knowledge-base/"],
+      "audience": "Protocol implementers, core maintainers"
+    }
+  ],
+  "faq": {
+    "en": "docs/faq.md",
+    "zh": "docs/faq.zh-CN.md",
+    "coreTopics": [
+      "production-ready",
+      "no-blockchain",
+      "vs-notes",
+      "vs-crm",
+      "external-ai-mcp",
+      "data-migration",
+      "no-token",
+      "three-antis",
+      "contribute",
+      "no-ai-training",
+      "offline",
+      "license"
+    ]
+  },
+  "guides": [
+    {
+      "num": "01",
+      "enPath": "docs/guide/01-system-architecture.en.md",
+      "zhPath": "docs/guide/01-system-architecture.zh-CN.md",
+      "enTitle": "System Architecture & Component Map",
+      "zhTitle": "系统全景与组件字典"
+    },
+    {
+      "num": "02",
+      "enPath": "docs/guide/02-self-hosting-deployment.en.md",
+      "zhPath": "docs/guide/02-self-hosting-deployment.zh-CN.md",
+      "enTitle": "Self-Hosting & Deployment Guide",
+      "zhTitle": "多形态自托管部署指南"
+    },
+    {
+      "num": "03",
+      "enPath": "docs/guide/03-compute-and-ai-workers.en.md",
+      "zhPath": "docs/guide/03-compute-and-ai-workers.zh-CN.md",
+      "enTitle": "Local AI & Compute Workers",
+      "zhTitle": "本地 AI 与分布式算力扩展"
+    },
+    {
+      "num": "04",
+      "enPath": "docs/guide/04-developer-local-setup.en.md",
+      "zhPath": "docs/guide/04-developer-local-setup.zh-CN.md",
+      "enTitle": "Developer Local Environment & Simulation",
+      "zhTitle": "开发者本地环境与仿真沙箱"
+    },
+    {
+      "num": "05",
+      "enPath": "docs/guide/05-diagnostics.en.md",
+      "zhPath": "docs/guide/05-diagnostics.zh-CN.md",
+      "enTitle": "Diagnostics & Common Issues",
+      "zhTitle": "故障诊断与排障手册"
+    }
+  ],
+  "governanceDocs": [
+    "CONSTITUTION.md",
+    "CONSTITUTION.en.md",
+    "MANIFESTO.zh-CN.md",
+    "MANIFESTO.en.md",
+    "docs/open-source-boundary.md",
+    "docs/PUBLIC-DOCS-SANITIZATION-SPEC.md"
+  ]
+}

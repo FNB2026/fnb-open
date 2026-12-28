@@ -1,5 +1,8 @@
 # Frequently Asked Questions
 
+> **English** | [中文](./faq.zh-CN.md)
+> **Scope**: This FAQ covers product positioning, protocol boundaries, privacy & anti-abuse guardrails, and licensing. For deployment troubleshooting, stuck transcriptions, port conflicts, or worker diagnostics, see [05 · Diagnostics & Common Issues](./guide/05-diagnostics.en.md).
+
 ## Is FNB production-ready?
 
 FNB is currently in real-device daily validation across iOS, Android, and Pocket Node (old Android phone server). Cross-platform desktop node installers (macOS / Windows / Linux) and a 1:1 interactive mobile web demo are already publicly available at [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). The public protocol has frozen `v0.1.0-preview.1` and pre-released `object-exchange-v1.0.0-preview.1`, while `v0.2` drafts (`RFC-0005`, `RFC-0006`) are open for review.
@@ -27,6 +30,14 @@ Yes. [RFC-0006](../rfcs/0006-portable-personal-memory-bundle.md) defines an owne
 ## Will FNB have a token or cryptocurrency?
 
 No. FNB explicitly forbids financializing relationships or turning FNB Credit into any tradable or speculative asset (see [CONSTITUTION.en.md](../CONSTITUTION.en.md)).
+
+## Will my home node or Pocket Node ever be used for PCDN, crypto mining, or an open public compute/relay pool?
+
+Never. FNB enforces three hard architectural boundaries—**no PCDN, no mining, and no open public compute or relay pools**:
+
+- **No PCDN**: Optional federated P2P seeding is strictly limited to Ed25519-signed official release packages among mutually trusted Gate I peers (500 MiB pool cap, default 2 MiB/s upload cap, no public BT/DHT, toggleable anytime). Large AI models are never seeded over the public internet by default.
+- **No mining**: FNB never mines cryptocurrency, runs DePIN yield schemes, or burns home hardware on global consensus. Lightweight `Micro-PoW` (0.2–3s) is used strictly as an anti-spam stamp on untrusted stranger handshakes, mints nothing, and imposes zero PoW tax on trusted peers.
+- **No open public compute or relay pools**: Your node serves only you and your explicitly authorized close circle. Plaintext AI compute stays strictly within your own devices, explicitly delegated first-degree trusted workers (zero disk retention, anonymized speaker labels), or your own configured cloud gateway—never untrusted strangers. Encrypted guardian mailboxes never turn home devices into open public relays.
 
 ## Can I contribute?
 

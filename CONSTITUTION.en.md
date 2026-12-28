@@ -93,12 +93,12 @@ third-party integration may cross the following eight redlines:
      fail-closed gateways); cognitive increments distilled by the user belong
      permanently to the user's personal node.
 
-7. **Anti-Financialization and Anti-Social-Credit Tyranny**
+7. **Anti-Financialization and Anti-Single-Score Labeling**
    - Human beings, relationships, and trust shall never be financialized; FNB
      Credit or relationship graphs shall never be packaged into speculative or
      tradable assets.
    - People shall never be compressed into a single credit score, nor subjected
-     to public shaming, moral scoring, or emotional manipulation.
+     to public labeling, moral judgment, or emotional manipulation.
 
 8. **Separation of Powers and Zero Coercion**
    - Contribution, reputation, money, and governance authority are not freely
@@ -114,9 +114,9 @@ third-party integration may cross the following eight redlines:
 
 | Tier | Jurisdiction | Amendment Authority & Capital Boundary |
 | :--- | :--- | :--- |
-| **Tier 1: Constitutional Layer** | Mission, the eight non-negotiable redlines, data sovereignty, cryptographic authenticity, protocol neutrality, and anti-exploitation principles | **Absolutely immutable against capital, boards, or short-term commercial targets** |
+| **Tier 1: Constitutional Layer** | Mission, the eight non-negotiable redlines, data sovereignty, cryptographic authenticity, protocol neutrality, and the principle that tools serve people | **Absolutely immutable against capital, boards, or short-term commercial targets** |
 | **Tier 2: Protocol Layer** | Frozen `fnb-open` schemas, federated sync, permission snapshots, MCP/plugin sandboxes, and conformance rules | Evolves through field validation and public RFCs; strictly subordinate to Tier 1 |
-| **Tier 3: Commercial Layer** | Optional cloud storage/hosting, enterprise & self-hosting services, official hardware, developer tooling, and value-added ecosystem | **Capital may enter only Tier 3** (and non-constitutional protocol engineering grants) |
+| **Tier 3: Commercial Layer** | Proprietary/fine-tuned models, zero-data-retention cloud compute, zero-knowledge encrypted disaster recovery, official hardware, and value-added ecosystem | **Zero equity financing**; funded solely through voluntary community donations, off-client corporate ecosystem sponsorships with no governance or data claims, and compliant value-added service revenue |
 
 - **Governance Evolution (Meritocracy Over Vote-Buying)**: Early-stage
   stewardship protects constitutional DNA; mid-stage federation transitions to
@@ -135,6 +135,6 @@ third-party integration may cross the following eight redlines:
 
 FNB explicitly refuses to become: another social feed, an algorithmic public
 square, a stranger-matching app, an AI fortune-telling or emotional-dependency
-manipulation tool, a centralized surveillance system, a speculative crypto/Web3
-token scheme, a social credit scoring engine, or a new gateway for platform
-capitalism.
+manipulation tool, a centralized data-collection and profiling system, a
+speculative crypto/Web3 token scheme, a single-score rating engine, or a new
+gateway for traffic monetization and relationship commodification.
