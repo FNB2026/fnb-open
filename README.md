@@ -5,7 +5,8 @@
 [![Repository Hygiene](https://github.com/FNB2026/fnb-open/actions/workflows/repository-hygiene.yml/badge.svg)](https://github.com/FNB2026/fnb-open/actions/workflows/repository-hygiene.yml)
 
 <p align="center">
-  <b>English</b> | <a href="#fnb-open-中文">中文</a>
+  <b>English</b> | <a href="#fnb-open-中文">简体中文</a> | <a href="./docs/i18n/README.zh-Hant.md">繁體中文</a> | <a href="./docs/i18n/README.ja.md">日本語</a> | <a href="./docs/i18n/README.ko.md">한국어</a> | <a href="./docs/i18n/README.de.md">Deutsch</a> | <a href="./docs/i18n/README.fr.md">Français</a> | <a href="./docs/i18n/README.es.md">Español</a> | <a href="./docs/i18n/README.ru.md">Русский</a><br />
+  <a href="./docs/i18n/README.hi.md">हिन्दी</a> | <a href="./docs/i18n/README.my.md">မြန်မာဘာသာ</a> | <a href="./docs/i18n/README.vi.md">Tiếng Việt</a> | <a href="./docs/i18n/README.th.md">ภาษาไทย</a> | <a href="./docs/i18n/README.id.md">Bahasa Indonesia</a> | <a href="./docs/i18n/README.ar.md">العربية</a> | <a href="./docs/i18n/README.fa.md">فارسی</a> | <a href="./docs/i18n/README.he.md">עברית</a>
 </p>
 
 ---
@@ -131,7 +132,8 @@ full license texts.
 ## FNB Open 中文
 
 <p align="center">
-  <a href="#fnb-open">English</a> | <b>中文</b>
+  <a href="#fnb-open">English</a> | <b>简体中文</b> | <a href="./docs/i18n/README.zh-Hant.md">繁體中文</a> | <a href="./docs/i18n/README.ja.md">日本語</a> | <a href="./docs/i18n/README.ko.md">한국어</a> | <a href="./docs/i18n/README.de.md">Deutsch</a> | <a href="./docs/i18n/README.fr.md">Français</a> | <a href="./docs/i18n/README.es.md">Español</a> | <a href="./docs/i18n/README.ru.md">Русский</a><br />
+  <a href="./docs/i18n/README.hi.md">हिन्दी</a> | <a href="./docs/i18n/README.my.md">မြန်မာဘာသာ</a> | <a href="./docs/i18n/README.vi.md">Tiếng Việt</a> | <a href="./docs/i18n/README.th.md">ภาษาไทย</a> | <a href="./docs/i18n/README.id.md">Bahasa Indonesia</a> | <a href="./docs/i18n/README.ar.md">العربية</a> | <a href="./docs/i18n/README.fa.md">فارسی</a> | <a href="./docs/i18n/README.he.md">עברית</a>
 </p>
 
 FNB 正在构建**面向后平台 AI 时代的本地优先关系与记忆操作系统**；在底层开放协议维度，它定义了一块以个体为主权边界的**个人主权计算平台（Personal Sovereign Computing Platform）**。
