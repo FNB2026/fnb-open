@@ -47,7 +47,7 @@ flowchart LR
 1. **Home Node Plane (`api` + Database + `im-worker`)**: The always-on source of truth. Owns user authentication, memories, IM rooms, blocks, nodes, job scheduling, result verification, and private media streaming.
 2. **Compute Worker Plane (`worker` + LLM / ASR)**: Stateless, pluggable compute workers running on any machine with CPU/GPU/NPU headroom. Workers connect **outbound** to the Home Node over HTTP — compute hosts never need inbound firewall ports.
 3. **Storage Replica Plane (Local Volume + Optional `s3`)**: Primary media lives on the Home Node's local volume. When the optional `s3` profile is enabled, encrypted copies are asynchronously replicated to MinIO or any S3-compatible bucket.
-4. **Client Plane (Mobile App / Desktop Console / Pocket Node)**: Local-first user surfaces that cache state, record media, and sync with the Home Node.
+4. **Client Plane (Mobile App / Desktop Console / Pocket Node)**: Local-first user surfaces that cache state, record media, and sync with the Home Node. The Desktop Launcher uses a native multi-window architecture (Wails v3) with unified QR onboarding and passwordless mobile-to-desktop QR sign-in.
 
 ---
 
@@ -111,6 +111,16 @@ Key design invariants:
 4. After writing to MinIO or an external S3 bucket, the node **reads back, decrypts, and verifies the original SHA-256** before recording the replica in `data_locations`.
 
 This turns S3 into a **zero-trust encrypted staging & redundancy layer**: protecting against single-disk failure, enforcing sensitivity boundaries, and laying the groundwork for future hot/cold media tiering.
+
+### 3.3 Same-Node Physical Deduplication (CAS Pool & Hard Links)
+When multiple household accounts share a Home Node, identical photos, voice recordings, or attachments frequently appear across rooms and accounts. The Home Node maintains a local content-addressed storage (CAS) pool for **SHA-256** physical deduplication:
+- **Strict logical isolation, shared physical blocks**: Per-account metadata, permissions, and logical paths remain completely isolated, while identical payloads share read-only-hardened hard links on disk with streaming pass-through for large files.
+- **Zero-overhead stats & overnight two-phase GC**: Deduplication metrics are served from a lightweight cache, and unreferenced physical blobs are reclaimed safely by a throttled overnight two-phase garbage collector without disrupting daytime I/O.
+
+### 3.4 Dual-Track Universal Import Engine
+FNB separates ingestion into a **real-time capture track** (live chats, voice notes, photos) and a **batch historical archive track** (chat exports, photo libraries, historical call recordings):
+- The desktop Import Center and CLI expose dual-track throughput/progress metrics alongside OS-specific permission guidance (macOS / Windows).
+- Imported archives, offline photo scene indexes, and face-label calibrations feed into the same traceable asset pipeline and automatically queue into the account-isolated V5 memory derivation pipeline.
 
 ---
 

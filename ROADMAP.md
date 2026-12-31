@@ -1,6 +1,17 @@
 # FNB Public Roadmap
 
-> **Current Stage Alignment:** `v0.1.0-preview.1` and `object-exchange-v1.0.0-preview.1` remain frozen byte-for-byte while primary engineering focuses on iOS/Android/Pocket Node real-device daily validation. Public desktop node launcher downloads and a 1:1 interactive web demo are live at [fnbapp.net](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). Unfrozen `v0.2` draft RFCs (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review without altering any `v0.1` frozen bytes.
+> **Current Stage Alignment (`2026-12-31`):** `v0.1.0-preview.1` and `object-exchange-v1.0.0-preview.1` remain frozen byte-for-byte while primary engineering validates the V5 tiered event pyramid, local-worker recursive memory derivation, native multi-window Desktop Launcher (Wails v3), CAS physical deduplication, IM full-media & call-recording projection, and dual-track archive import across iOS, Android, desktop, and Pocket Node. Public desktop node launcher downloads and a 1:1 interactive web demo are live at [fnbapp.net](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). Unfrozen `v0.2` draft RFCs (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review without altering any `v0.1` frozen bytes.
+
+## Live Engineering & Self-Hosting Baseline 🟢
+
+These milestones are live across the official release lines (`server v0.3.30`, `node-launcher v0.3.18`, `mobile v1.0.14`, `pocket v0.3.16`) while the full product implementation remains private ahead of Beta readiness:
+
+- [x] Four-line self-hosting editions running the same Go core (`Linux Docker / Postgres`, `Desktop Launcher / Wails v3 + SQLite`, `Pocket Node / Android + SQLite`, and `iOS / Android` clients)
+- [x] V5 tiered event pyramid (`block_tier` L0–L3 + orthogonal `significance`) and local-worker recursive derivation with layer-by-layer user confirmation
+- [x] Same-node cross-account / cross-room SHA-256 CAS physical deduplication with read-only hard links and throttled overnight two-phase GC
+- [x] Dual-track universal import engine (real-time capture + historical chat, photo, and call-recording archives) with OS-specific permission guidance
+- [x] IM full-media pipeline, live-to-replay call cards, desktop canvas message bubbles, and archive media/call-recording projection
+- [x] Global 17-locale localization across clients, desktop launcher, pocket node, websites, and public README matrix
 
 ## Phase 1: Public Manifesto and Domain Model 🟢
 
@@ -43,6 +54,7 @@
 - [ ] Publish Go SDK preview
 - [x] Provide a local Object Exchange Mock development tool with synthetic data
 - [x] Publish highest-order [FNB Constitution](./CONSTITUTION.md) in `fnb-open`
+- [x] Publish bilingual operator & developer guides (`docs/guide/01`–`05`), `docs/public-manifest.json`, and 17-locale README matrix (`docs/i18n/`)
 - [x] Draft `v0.2` protocol spearhead skeletons (without altering frozen `v0.1.0-preview.1` bytes): [RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) (MCP Personal Memory Profile) & [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md) (Portable Personal Memory Bundle & Cryptographic Erasure)
 - [ ] Advance `v0.2` P1/P2 protocol RFCs after field validation: Gate I Sovereign Identity & `SignedEndpointRecord` (RFC-0007), Signed Update Manifest (RFC-0008), Gate F Federation & Blind Mailbox (RFC-0009), Device-Signed Hash DAG / `ModerationLabel` / Micro-PoW (RFC-0010)
 

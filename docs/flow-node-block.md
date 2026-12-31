@@ -50,3 +50,24 @@ Key principle: **AI output must not directly become a Block.** It must first
 become a BlockDraft, then be confirmed, rejected, or rewritten by the user. A
 durable AI-derived Block records the confirming actor, confirmation event,
 operation, timestamp, and the source Draft; rewrites also retain the Correction.
+
+## Tiered Event Pyramid & Recursive Derivation (V5)
+
+As a personal node accumulates years of conversations, photos, and audio records,
+flat blocks become hard to navigate. FNB organizes derived Blocks into a
+**tiered event pyramid** (`block_tier`) paired with an orthogonal importance
+dimension (`significance`):
+
+- **L0 (Raw Source Anchor)**: Immutable Flow events, messages, photos, and audio
+  recordings anchored by `source_refs`.
+- **L1 (Episodic Event)**: Concrete, time-bounded moments or interactions
+  synthesized from L0 sources.
+- **L2 (Phase / Experience)**: Multi-event threads, trips, projects, or periods
+  recursively derived from confirmed L1 blocks.
+- **L3 (Long-Term Theme / Chapter)**: High-level life arcs and durable patterns
+  recursively derived from confirmed L2 blocks.
+
+The same governance rule holds at every tier: **recursive derivation never skips
+levels and never auto-commits.** Each upward step emits a reviewable draft with
+traceable `source_refs` anchored back to lower tiers so the user can confirm,
+edit, or reject it in the review workbench before it becomes canonical.

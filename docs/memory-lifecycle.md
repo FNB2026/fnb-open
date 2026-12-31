@@ -53,5 +53,11 @@ is independent from its retention lifecycle:
 - **Users can delete** any memory they own
 - **AI cannot permanently delete** user memories
 - **AI suggestions** require user confirmation before becoming canonical
+- **Layer-by-layer confirmation**: Recursive derivation (`L0 → L1 → L2 → L3`)
+  produces reviewable proposals at each tier rather than jumping straight from
+  raw logs to high-level conclusions
+- **Dual-track ingestion**: Both real-time capture (IM, voice notes, photos) and
+  batch historical archive imports (chat backups, photo libraries, call
+  recordings) enter the same traceable source and governance pipeline
 - **Redaction** preserves the event but hides the content
 - **Export** includes all memory metadata and sources

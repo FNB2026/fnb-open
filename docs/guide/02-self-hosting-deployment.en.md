@@ -11,7 +11,7 @@ All official FNB node editions run the **exact same Go core logic** (`api`, auth
 
 | Deployment Form | Ideal Scenario | Database | Always-On? | Recommended When |
 | :--- | :--- | :--- | :--- | :--- |
-| **Desktop Node Launcher** (macOS / Windows / Linux) | Personal single-computer setup with zero Docker/DB experience | Embedded SQLite | Only while computer is awake | Trying FNB quickly or running a personal workstation node |
+| **Desktop Node Launcher** (macOS / Windows / Linux, Wails v3 native multi-window) | Personal single-computer setup with zero Docker/DB experience | Embedded SQLite | Only while computer is awake | Trying FNB quickly or running a personal workstation node |
 | **Linux Docker Node** (`docker compose`) | 24×7 home server, NAS, or VPS; multi-user households or friends nodes | PostgreSQL 16 + pgvector | **Yes (24×7)** | Primary production personal node with mobile access anywhere |
 | **Pocket Node (Android)** | Repurposing an idle Android phone as a silent, low-power personal node | Embedded SQLite | **Yes (plugged in)** | Ultra-low-power 24×7 node without buying a NAS or server |
 
@@ -86,8 +86,8 @@ curl -fsS http://127.0.0.1:8090/healthz
 ## 4. Public Ingress & Registration Security
 
 - **Public Ingress**: Expose only the `api` port through a TLS-terminating reverse proxy (Caddy / Nginx) or an outbound tunnel (`cloudflared` / Tailscale Funnel) pointed at `https://node.example.com`. Never expose PostgreSQL (`5432`) or MinIO (`9000/9001`) to the public internet.
-- **Owner Claim & Invite Gate**:
-  - The first account registered claims node ownership.
+- **Owner Claim, Unified QR Onboarding & Invite Gate**:
+  - The first account registered claims node ownership; fresh nodes support role-split onboarding, unified single-QR owner pairing, and passwordless mobile-to-desktop QR sign-in.
   - By default, `registration_mode` locks to `owner_invite_only` after ownership is claimed.
   - To onboard family or friends, the owner issues a **time-limited, single-use invite QR code** from the App, Desktop Console, or CLI.
 - **Multi-Node Isolation vs. Peer Sync**:
