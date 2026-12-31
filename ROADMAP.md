@@ -1,6 +1,6 @@
 # FNB Public Roadmap
 
-> **Current Stage Alignment:** `v0.1.0-preview.1` and `object-exchange-v1.0.0-preview.1` remain frozen byte-for-byte while primary engineering focuses on iOS/Android/Pocket Node real-device daily validation. Public desktop node launcher downloads and a 1:1 interactive web demo are live at [fnbapp.net](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). Unfrozen `v0.2` draft RFCs (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review without altering any `v0.1` frozen bytes.
+> **Current Stage Alignment:** `v0.1.0-preview.1` and `object-exchange-v1.0.0-preview.1` remain frozen byte-for-byte while primary engineering validates the V5 tiered event pyramid, local-worker recursive memory derivation, native multi-window Desktop Launcher (Wails v3), CAS physical deduplication, and dual-track archive import across iOS, Android, desktop, and Pocket Node. Public desktop node launcher downloads and a 1:1 interactive web demo are live at [fnbapp.net](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). Unfrozen `v0.2` draft RFCs (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review without altering any `v0.1` frozen bytes.
 
 ## Phase 1: Public Manifesto and Domain Model 🟢
 

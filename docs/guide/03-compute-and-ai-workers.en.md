@@ -116,6 +116,15 @@ Every worker classifies its inference endpoint into one of three tiers:
 
 `FNB_WORKER_COMPUTE_ORIGIN` can override the auto-classification when the resolved endpoint is not cloud, but a public cloud endpoint can never be relabeled as local or LAN. Compute origin is stored in worker metadata and used by the router.
 
+### 3.1 V5 Recursive Memory Derivation & Context Guardrails
+
+Under the V5 tiered event pyramid, local LLM workers execute layer-by-layer recursive derivation (`L0 → L1 → L2 → L3`) with dedicated scheduling and output guardrails:
+
+- **`deferred` routing & account isolation**: Derivation jobs route through the `deferred` queue with per-account `realtime_backlog` isolation (plus unowned fallback), preventing one account's historical archive backfill from starving another member's live derivation.
+- **Unready Ollama worker filtering**: The router skips Ollama workers that are not yet ready before dispatching derivation jobs, avoiding avoidable claim-and-timeout churn.
+- **Tier locking & `L0 source_refs` anchoring**: Both prompt framing and result validation lock the target tier and keep `L0 source_refs` anchored so models cannot skip levels; every derived output lands in the user's review workbench as a draft before becoming canonical.
+- **Context sizing & truncation detection**: Ollama requests explicitly set `num_ctx=16384`, paired with prompt budget truncation and output-truncation detection so truncated generations trigger controlled retries rather than writing partial blocks.
+
 ---
 
 ## 4. The `ffmpeg` Startup Gate

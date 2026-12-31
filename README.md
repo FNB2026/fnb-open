@@ -23,7 +23,7 @@ This repository contains the public manifesto, domain model, protocol artifacts,
 
 **The official product is in development and validation.** Its implementation remains private until the security, privacy, and beta readiness gates are complete. Public protocol evidence is available in the [preview status and verification notes](./docs/protocol-preview-status.md).
 
-> **Current stage:** Primary engineering is focused on real-device daily validation on iOS, Android, and Pocket Node. Public desktop downloads (macOS / Windows / Linux) and a 1:1 interactive mobile web demo are live at [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). The frozen `v0.1.0-preview.1` schemas and `object-exchange-v1.0.0-preview.1` contract remain byte-exact and unchanged, while unfrozen `v0.2` draft discussions (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review.
+> **Current stage:** Primary engineering is validating the V5 tiered memory & local-worker recursive derivation loop, native multi-window Desktop Launcher (Wails v3), cross-account CAS physical deduplication, and dual-track archive import across iOS, Android, desktop, and Pocket Node. Public desktop downloads (macOS / Windows / Linux) and a 1:1 interactive mobile web demo are live at [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). The frozen `v0.1.0-preview.1` schemas and `object-exchange-v1.0.0-preview.1` contract remain byte-exact and unchanged, while unfrozen `v0.2` draft discussions (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review.
 
 ---
 
@@ -146,7 +146,7 @@ FNB 正在构建**面向后平台 AI 时代的本地优先关系与记忆操作�
 
 **官方产品仍在真机验证中。** 官方产品实现保持私有，直到安全、隐私和 Beta 就绪门禁全部通过。公开协议验证记录见[预览状态与验证说明](./docs/protocol-preview-status.md)。
 
-> **当前阶段**：研发重心聚焦于双端真机（iOS / Android）与旧手机节点（Pocket Node）日常自用闭环；跨平台桌面节点启动器（macOS / Windows / Linux）与 1:1 移动客户端在线体验已开放至 [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) 与 [fnbapp.net/demo](https://www.fnbapp.net/demo/)。已冻结的 `v0.1.0-preview.1` 与 `object-exchange-v1.0.0-preview.1` 协议字节保持完全不变，同时在 `specs/v0.2/` 开启了非冻结 `v0.2` 草案讨论（`RFC-0005`、`RFC-0006`）。
+> **当前阶段**：研发重心聚焦于 V5 三层事件金字塔与本地 Worker 递归记忆推导闭环、Wails v3 原生多窗口桌面启动器、同节点 CAS 物理去重与双轨制通用导入引擎在 iOS、Android、桌面端及 Pocket Node 上的真机验证；跨平台桌面节点启动器（macOS / Windows / Linux）与 1:1 移动客户端在线体验已开放至 [fnbapp.net/#downloads](https://www.fnbapp.net/#downloads) 与 [fnbapp.net/demo](https://www.fnbapp.net/demo/)。已冻结的 `v0.1.0-preview.1` 与 `object-exchange-v1.0.0-preview.1` 协议字节保持完全不变，同时在 `specs/v0.2/` 开启了非冻结 `v0.2` 草案讨论（`RFC-0005`、`RFC-0006`）。
 
 ---
 
