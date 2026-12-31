@@ -103,10 +103,10 @@ FNB is built on the belief that:
 
 | Track | Latest Baseline | Landed Highlights |
 |-------|-----------------|-------------------|
-| **Home Node Server** | `server v0.3.30` | V5 tiered event pyramid (`L0→L3`) & local-worker recursive derivation, same-node SHA-256 CAS deduplication, IM full-media & call-recording projection |
-| **Desktop Launcher** | `node-launcher v0.3.18` | Wails v3 native multi-window console, unified QR onboarding & passwordless QR sign-in, dual-track import center |
-| **Mobile App** | `mobile v1.0.14` | iOS / Android local-first client, live-to-replay call cards, V5 review workbench, 17-locale UI |
-| **Pocket Node** | `pocket v0.3.16` | Repurposed Android always-on personal node with embedded SQLite and full core API parity |
+| **Home Node Server** | `server v0.3.34` | V5 tiered event pyramid (`L0→L3`) & local-worker recursive derivation, same-node SHA-256 CAS deduplication, PG v68 hash index, IM full-media & call-recording projection |
+| **Desktop Launcher** | `node-launcher v0.3.20` | Wails v3 native multi-window console, QR onboarding & passwordless sign-in, dual-track import center, verified auto-update staging with user-confirmed install |
+| **Mobile App** | `mobile v1.0.16` | iOS / Android local-first client, layered page navigation & adaptive sheets, call replay, V5 review workbench, 17-locale UI |
+| **Pocket Node** | `pocket v0.3.17` | Dual-ABI Android always-on personal node with embedded SQLite, offline ASR, battery/thermal guards and full core API parity |
 
 ### Open-Source & Protocol Roadmap
 
@@ -240,10 +240,10 @@ FNB 相信：
 
 | 产线 | 最新基线 | 已落地核心能力 |
 |------|----------|----------------|
-| **主节点服务端** | `server v0.3.30` | V5 三层事件金字塔（`L0→L3`）与本地 Worker 递归推导、同节点 SHA-256 CAS 物理去重、IM 全媒体与归档录音投影 |
-| **桌面节点启动器** | `node-launcher v0.3.18` | Wails v3 原生多窗口控制台、首主一码合一配对与桌面扫码免密登录、双轨制通用导入中心 |
-| **移动客户端** | `mobile v1.0.14` | iOS / Android 本地优先客户端、通话同卡回放、V5 整理工作台、17 语种全球本地化 |
-| **Pocket Node** | `pocket v0.3.16` | 旧 Android 手机常驻个人节点（内嵌 SQLite），与主节点保持同一套核心 API 语义 |
+| **主节点服务端** | `server v0.3.34` | V5 三层事件金字塔（`L0→L3`）与本地 Worker 递归推导、同节点 SHA-256 CAS 物理去重、PG v68 哈希索引、IM 全媒体与归档录音投影 |
+| **桌面节点启动器** | `node-launcher v0.3.20` | Wails v3 原生多窗口控制台、首主一码合一配对与扫码免密登录、双轨制通用导入中心、自动校验暂存并确认安装更新 |
+| **移动客户端** | `mobile v1.0.16` | iOS / Android 本地优先客户端、分层页面导航与自适应抽屉、通话同卡回放、V5 整理工作台、17 语种全球本地化 |
+| **Pocket Node** | `pocket v0.3.17` | 双 ABI 旧 Android 手机常驻个人节点（内嵌 SQLite、离线语音转写与电池/温度守护），与主节点保持同一套核心 API 语义 |
 
 ### 开源协议与生态路线图
 

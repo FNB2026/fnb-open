@@ -4,13 +4,15 @@
 
 ## Live Engineering & Self-Hosting Baseline 🟢
 
-These milestones are live across the official release lines (`server v0.3.30`, `node-launcher v0.3.18`, `mobile v1.0.14`, `pocket v0.3.16`) while the full product implementation remains private ahead of Beta readiness:
+These milestones are live across the official release lines (`server v0.3.34`, `node-launcher v0.3.20`, `mobile v1.0.16`, `pocket v0.3.17`) while the full product implementation remains private ahead of Beta readiness:
 
 - [x] Four-line self-hosting editions running the same Go core (`Linux Docker / Postgres`, `Desktop Launcher / Wails v3 + SQLite`, `Pocket Node / Android + SQLite`, and `iOS / Android` clients)
 - [x] V5 tiered event pyramid (`block_tier` L0–L3 + orthogonal `significance`) and local-worker recursive derivation with layer-by-layer user confirmation
 - [x] Same-node cross-account / cross-room SHA-256 CAS physical deduplication with read-only hard links and throttled overnight two-phase GC
 - [x] Dual-track universal import engine (real-time capture + historical chat, photo, and call-recording archives) with OS-specific permission guidance
 - [x] IM full-media pipeline, live-to-replay call cards, desktop canvas message bubbles, and archive media/call-recording projection
+- [x] Signed update manifests with automatic verified staging, explicit install confirmation, and pre-login update checks
+- [x] Layered mobile page navigation, adaptive governance/task surfaces, and isolated shared-memory previews
 - [x] Global 17-locale localization across clients, desktop launcher, pocket node, websites, and public README matrix
 
 ## Phase 1: Public Manifesto and Domain Model 🟢
