@@ -99,12 +99,26 @@ FNB is built on the belief that:
 
 ## Roadmap
 
+### Current Release & Engineering Baseline (`2026-12-31`)
+
+| Track | Latest Baseline | Landed Highlights |
+|-------|-----------------|-------------------|
+| **Home Node Server** | `server v0.3.30` | V5 tiered event pyramid (`L0→L3`) & local-worker recursive derivation, same-node SHA-256 CAS deduplication, IM full-media & call-recording projection |
+| **Desktop Launcher** | `node-launcher v0.3.18` | Wails v3 native multi-window console, unified QR onboarding & passwordless QR sign-in, dual-track import center |
+| **Mobile App** | `mobile v1.0.14` | iOS / Android local-first client, live-to-replay call cards, V5 review workbench, 17-locale UI |
+| **Pocket Node** | `pocket v0.3.16` | Repurposed Android always-on personal node with embedded SQLite and full core API parity |
+
+### Open-Source & Protocol Roadmap
+
+Full milestone checklist: [ROADMAP.md](./ROADMAP.md)
+
 | Phase | Focus | Status |
 |-------|-------|--------|
-| Phase 1 | Public constitution, manifesto, and domain model | ✅ Complete |
-| Phase 2 | Protocol schemas (`v0.1` frozen, `object-exchange` pre-released, `v0.2` drafts) & SDK preview | 🟡 In progress |
+| Phase 1 | Public constitution, manifesto, domain model & synthetic examples | ✅ Complete |
+| Phase 2 | Protocol schemas (`v0.1` frozen, `object-exchange` pre-released, `v0.2` drafts), bilingual guides, 17-locale docs & SDK preview | 🟡 In progress |
 | Phase 3 | Plugin & MCP ecosystem preview | 📋 Planned |
-| Phase 4 | Selective engineering modules & full source-release evaluation after beta | 📋 Future |
+| Phase 4 | Selective engineering source release (domain packages, synthetic importer, public shells) | 📋 Planned |
+| Phase 5 | Full source-release evaluation after beta, privacy, security & governance gates | 📋 Future |
 
 ## Contact / 联系我们
 
@@ -222,12 +236,26 @@ FNB 相信：
 
 ## 路线图
 
+### 当前四线发行与工程实证基线（`2026-12-31`）
+
+| 产线 | 最新基线 | 已落地核心能力 |
+|------|----------|----------------|
+| **主节点服务端** | `server v0.3.30` | V5 三层事件金字塔（`L0→L3`）与本地 Worker 递归推导、同节点 SHA-256 CAS 物理去重、IM 全媒体与归档录音投影 |
+| **桌面节点启动器** | `node-launcher v0.3.18` | Wails v3 原生多窗口控制台、首主一码合一配对与桌面扫码免密登录、双轨制通用导入中心 |
+| **移动客户端** | `mobile v1.0.14` | iOS / Android 本地优先客户端、通话同卡回放、V5 整理工作台、17 语种全球本地化 |
+| **Pocket Node** | `pocket v0.3.16` | 旧 Android 手机常驻个人节点（内嵌 SQLite），与主节点保持同一套核心 API 语义 |
+
+### 开源协议与生态路线图
+
+完整里程碑勾选清单见 [ROADMAP.md](./ROADMAP.md)。
+
 | 阶段 | 目标 | 状态 |
 |------|------|------|
-| Phase 1 | 公开发布宪法、宣言和领域模型 | ✅ 已完成 |
-| Phase 2 | 协议规范（`v0.1` 冻结、`object-exchange` 预发布、`v0.2` 草案）与 SDK 预览 | 🟡 进行中 |
+| Phase 1 | 公开发布宪法、宣言、领域模型与合成样本 | ✅ 已完成 |
+| Phase 2 | 协议规范（`v0.1` 冻结、`object-exchange` 预发布、`v0.2` 草案）、中英文运维指南、17 语种文档与 SDK 预览 | 🟡 进行中 |
 | Phase 3 | 插件与 MCP 生态预览 | 📋 规划中 |
-| Phase 4 | 选择性开放工程模块与 Beta 后源码开放评估 | 📋 未来 |
+| Phase 4 | 选择性开放工程源码（领域包、合成导入器、公开客户端壳层） | 📋 规划中 |
+| Phase 5 | 完成 Beta、隐私、安全与治理门禁后的全面源码开放评估 | 📋 未来 |
 
 ## 联系我们
 

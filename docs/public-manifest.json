@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-31",
   "repoUrl": "https://github.com/FNB2026/fnb-open",
   "releases": {
-    "server": "v0.3.29",
+    "server": "v0.3.30",
     "mobile": "v1.0.14",
     "nodeLauncher": "v0.3.18",
     "pocket": "v0.3.16",
