@@ -70,7 +70,7 @@ FNB is built on the belief that:
 - [FNB Constitution](./CONSTITUTION.en.md) ([中文](./CONSTITUTION.md)) and [Manifesto](./MANIFESTO.en.md) ([中文](./MANIFESTO.zh-CN.md))
 - Public desktop downloads: [FNB Node Launcher](https://www.fnbapp.net/#downloads) (macOS / Windows / Linux) & [Interactive Web Demo](https://www.fnbapp.net/demo/)
 - Domain model, self-hosting, and operator guides (`docs/`)
-- Accepted Protocol RFCs (`RFC-0001~0004`) and unfrozen `v0.2` Drafts ([RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md), [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md), [`specs/v0.2/`](./specs/v0.2/README.md))
+- Accepted Protocol RFCs (`RFC-0001~0004`), unfrozen `v0.2` Drafts ([RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md), [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md), [`specs/v0.2/`](./specs/v0.2/README.md)), and the open [Digital Continuity Archive v1 Spec](./specs/digital-continuity-archive-v1.md)
 - JSON Schema v0.1, frozen at the immutable `v0.1.0-preview.1` tag with byte-exact SHA-256 digest manifest
 - HTTP Object Exchange OpenAPI contract (`specs/openapi/object-exchange/v1/`) and [GitHub Pre-release `object-exchange-v1.0.0-preview.1`](https://github.com/FNB2026/fnb-open/releases/tag/object-exchange-v1.0.0-preview.1)
 - Local synthetic Object Exchange Mock tool (`tools/object-exchange-mock.py`)
@@ -79,12 +79,12 @@ FNB is built on the belief that:
 - Deterministic synthetic fixture worlds reproducible from a scenario and a seed
 - Community governance
 
-### Planned Public Later (Phase 2+)
+### Planned Public Later (Phase 2+ / v0.3+ Track)
 - `v0.2` black-box conformance fixtures for RFC-0005 and RFC-0006
-- Published TypeScript SDK preview package (source in repo, pending publication authorization)
+- Published TypeScript SDK preview package (source in repo, pending G16 publication authorization)
 - Go SDK preview
-- Plugin starter templates
-- Next-stage protocol RFCs after field validation (Gate I sovereign identity & `SignedEndpointRecord`, signed update manifests, Gate F federation & blind mailbox)
+- MCP client integration examples & (on-demand, post-MCP) plugin starter templates
+- Post-field-validation protocol RFCs (`v0.3+` track, decoupled from Phase 2 closure): Gate I sovereign identity & `SignedEndpointRecord`, signed update manifests, Gate F federation & blind mailbox
 
 ### Not Public Before Beta Readiness
 - Official backend, mobile app, and web console implementations
@@ -99,14 +99,14 @@ FNB is built on the belief that:
 
 ## Roadmap
 
-### Current Release & Engineering Baseline (`2026-12-31`)
+### Current Release & Engineering Baseline (`2027-01-02`)
 
 | Track | Latest Baseline | Landed Highlights |
 |-------|-----------------|-------------------|
-| **Home Node Server** | `server v0.3.34` | V5 tiered event pyramid (`L0→L3`) & local-worker recursive derivation, same-node SHA-256 CAS deduplication, PG v68 hash index, IM full-media & call-recording projection |
-| **Desktop Launcher** | `node-launcher v0.3.20` | Wails v3 native multi-window console, QR onboarding & passwordless sign-in, dual-track import center, verified auto-update staging with user-confirmed install |
-| **Mobile App** | `mobile v1.0.16` | iOS / Android local-first client, layered page navigation & adaptive sheets, call replay, V5 review workbench, 17-locale UI |
-| **Pocket Node** | `pocket v0.3.17` | Dual-ABI Android always-on personal node with embedded SQLite, offline ASR, battery/thermal guards and full core API parity |
+| **Home Node Server** | `server v0.3.36` | V5 tiered event pyramid (`L0→L3`) & local-worker recursive derivation, same-node SHA-256 CAS deduplication, PG v68 hash index, IM full-media & call-recording projection |
+| **Desktop Launcher** | `node-launcher v0.3.21` | Wails v3 native multi-window console, QR onboarding & passwordless sign-in, dual-track import center, verified auto-update staging with user-confirmed install |
+| **Mobile App** | `mobile v1.0.17` | iOS / Android local-first client, layered page navigation & adaptive sheets, call replay, V5 review workbench, 17-locale UI |
+| **Pocket Node** | `pocket v0.3.18` | Dual-ABI Android always-on personal node with embedded SQLite, offline ASR, battery/thermal guards and full core API parity |
 
 ### Open-Source & Protocol Roadmap
 
@@ -115,8 +115,8 @@ Full milestone checklist: [ROADMAP.md](./ROADMAP.md)
 | Phase | Focus | Status |
 |-------|-------|--------|
 | Phase 1 | Public constitution, manifesto, domain model & synthetic examples | ✅ Complete |
-| Phase 2 | Protocol schemas (`v0.1` frozen, `object-exchange` pre-released, `v0.2` drafts), bilingual guides, 17-locale docs & SDK preview | 🟡 In progress |
-| Phase 3 | Plugin & MCP ecosystem preview | 📋 Planned |
+| Phase 2 | Protocol schemas (`v0.1` frozen, `object-exchange` pre-released, `v0.2` drafts & fixtures), bilingual guides, 17-locale docs & SDK preview | 🟡 In progress |
+| Phase 3 | MCP ecosystem preview (active first) & on-demand plugin guidelines (deferred) | 📋 Planned |
 | Phase 4 | Selective engineering source release (domain packages, synthetic importer, public shells) | 📋 Planned |
 | Phase 5 | Full source-release evaluation after beta, privacy, security & governance gates | 📋 Future |
 
@@ -207,7 +207,7 @@ FNB 相信：
 - [《FNB 项目宪法》](./CONSTITUTION.md)（[English](./CONSTITUTION.en.md)）与[《FNB 宣言》](./MANIFESTO.zh-CN.md)（[English](./MANIFESTO.en.md)）
 - 公开下载：[FNB Node Launcher](https://www.fnbapp.net/#downloads)（macOS / Windows / Linux）与[在线交互体验](https://www.fnbapp.net/demo/)
 - 领域模型、自托管部署与开发者指南（`docs/`）
-- 已接受协议 RFC（`RFC-0001~0004`）与非冻结 `v0.2` 草案（[RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md)、[RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md)、[`specs/v0.2/`](./specs/v0.2/README.md)）
+- 已接受协议 RFC（`RFC-0001~0004`）、非冻结 `v0.2` 草案（[RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md)、[RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md)、[`specs/v0.2/`](./specs/v0.2/README.md)）与开放[数字延续档案规范 v1](./specs/digital-continuity-archive-v1.md)
 - JSON Schema v0.1，已冻结于不可变标签 `v0.1.0-preview.1` 及逐字节 SHA-256 摘要清单
 - HTTP 对象交换 OpenAPI 契约（`specs/openapi/object-exchange/v1/`）与 [GitHub 预发行版 `object-exchange-v1.0.0-preview.1`](https://github.com/FNB2026/fnb-open/releases/tag/object-exchange-v1.0.0-preview.1)
 - 本地对象交换合成数据 Mock 工具（`tools/object-exchange-mock.py`）
@@ -216,12 +216,12 @@ FNB 相信：
 - 可由「场景 + seed」复现的确定性合成测试世界
 - 社区治理文档
 
-### 计划后续公开（Phase 2+）
+### 计划后续公开（Phase 2+ / v0.3+ 轨道）
 - RFC-0005 与 RFC-0006 对应的 `v0.2` 黑盒一致性夹具
-- TypeScript SDK 正式预览发版（源码已在仓内，待授权发布）
+- TypeScript SDK 正式预览发版（源码已在仓内，待 G16 授权发布）
 - Go SDK 预览版
-- 插件启动模板
-- 下一阶段协议 RFC（待真机实证沉淀后推进：Gate I 主权身份与 `SignedEndpointRecord`、签名更新清单、Gate F 跨主权联邦与盲信箱）
+- MCP 外部接入示例与按需插件启动模板（优先推进 MCP，插件体系按需后置）
+- 真机实证沉淀后的下一阶段协议 RFC（独立于 Phase 2 收口，归入 `v0.3+` 轨道：Gate I 主权身份与 `SignedEndpointRecord`、签名更新清单、Gate F 跨主权联邦与盲信箱）
 
 ### Beta 就绪前不公开
 - 官方后端、移动端应用与 Web 控制台实现
@@ -236,14 +236,14 @@ FNB 相信：
 
 ## 路线图
 
-### 当前四线发行与工程实证基线（`2026-12-31`）
+### 当前四线发行与工程实证基线（`2027-01-02`）
 
 | 产线 | 最新基线 | 已落地核心能力 |
 |------|----------|----------------|
-| **主节点服务端** | `server v0.3.34` | V5 三层事件金字塔（`L0→L3`）与本地 Worker 递归推导、同节点 SHA-256 CAS 物理去重、PG v68 哈希索引、IM 全媒体与归档录音投影 |
-| **桌面节点启动器** | `node-launcher v0.3.20` | Wails v3 原生多窗口控制台、首主一码合一配对与扫码免密登录、双轨制通用导入中心、自动校验暂存并确认安装更新 |
-| **移动客户端** | `mobile v1.0.16` | iOS / Android 本地优先客户端、分层页面导航与自适应抽屉、通话同卡回放、V5 整理工作台、17 语种全球本地化 |
-| **Pocket Node** | `pocket v0.3.17` | 双 ABI 旧 Android 手机常驻个人节点（内嵌 SQLite、离线语音转写与电池/温度守护），与主节点保持同一套核心 API 语义 |
+| **主节点服务端** | `server v0.3.36` | V5 三层事件金字塔（`L0→L3`）与本地 Worker 递归推导、同节点 SHA-256 CAS 物理去重、PG v68 哈希索引、IM 全媒体与归档录音投影 |
+| **桌面节点启动器** | `node-launcher v0.3.21` | Wails v3 原生多窗口控制台、首主一码合一配对与扫码免密登录、双轨制通用导入中心、自动校验暂存并确认安装更新 |
+| **移动客户端** | `mobile v1.0.17` | iOS / Android 本地优先客户端、分层页面导航与自适应抽屉、通话同卡回放、V5 整理工作台、17 语种全球本地化 |
+| **Pocket Node** | `pocket v0.3.18` | 双 ABI 旧 Android 手机常驻个人节点（内嵌 SQLite、离线语音转写与电池/温度守护），与主节点保持同一套核心 API 语义 |
 
 ### 开源协议与生态路线图
 
@@ -252,8 +252,8 @@ FNB 相信：
 | 阶段 | 目标 | 状态 |
 |------|------|------|
 | Phase 1 | 公开发布宪法、宣言、领域模型与合成样本 | ✅ 已完成 |
-| Phase 2 | 协议规范（`v0.1` 冻结、`object-exchange` 预发布、`v0.2` 草案）、中英文运维指南、17 语种文档与 SDK 预览 | 🟡 进行中 |
-| Phase 3 | 插件与 MCP 生态预览 | 📋 规划中 |
+| Phase 2 | 协议规范（`v0.1` 冻结、`object-exchange` 预发布、`v0.2` 草案与夹具）、中英文运维指南、17 语种文档与 SDK 预览 | 🟡 进行中 |
+| Phase 3 | MCP 生态预览（优先推进）与按需插件规范（策略后置） | 📋 规划中 |
 | Phase 4 | 选择性开放工程源码（领域包、合成导入器、公开客户端壳层） | 📋 规划中 |
 | Phase 5 | 完成 Beta、隐私、安全与治理门禁后的全面源码开放评估 | 📋 未来 |
 

@@ -1,10 +1,10 @@
 # FNB Public Roadmap
 
-> **Current Stage Alignment (`2026-12-31`):** `v0.1.0-preview.1` and `object-exchange-v1.0.0-preview.1` remain frozen byte-for-byte while primary engineering validates the V5 tiered event pyramid, local-worker recursive memory derivation, native multi-window Desktop Launcher (Wails v3), CAS physical deduplication, IM full-media & call-recording projection, and dual-track archive import across iOS, Android, desktop, and Pocket Node. Public desktop node launcher downloads and a 1:1 interactive web demo are live at [fnbapp.net](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). Unfrozen `v0.2` draft RFCs (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) are open for review without altering any `v0.1` frozen bytes.
+> **Current Stage Alignment (`2027-01-02`):** `v0.1.0-preview.1` and `object-exchange-v1.0.0-preview.1` remain frozen byte-for-byte while primary engineering validates the V5 tiered event pyramid, local-worker recursive memory derivation, native multi-window Desktop Launcher (Wails v3), CAS physical deduplication, IM full-media & call-recording projection, and dual-track archive import across iOS, Android, desktop, and Pocket Node. Public desktop node launcher downloads and a 1:1 interactive web demo are live at [fnbapp.net](https://www.fnbapp.net/#downloads) and [fnbapp.net/demo](https://www.fnbapp.net/demo/). Unfrozen `v0.2` draft RFCs (`RFC-0005`, `RFC-0006`, `specs/v0.2/`) and the open Digital Continuity Archive v1 specification (`specs/digital-continuity-archive-v1.md`) are open for review without altering any `v0.1` frozen bytes.
 
 ## Live Engineering & Self-Hosting Baseline 🟢
 
-These milestones are live across the official release lines (`server v0.3.34`, `node-launcher v0.3.20`, `mobile v1.0.16`, `pocket v0.3.17`) while the full product implementation remains private ahead of Beta readiness:
+These milestones are live across the official release lines (`server v0.3.36`, `node-launcher v0.3.21`, `mobile v1.0.17`, `pocket v0.3.18`) while the full product implementation remains private ahead of Beta readiness:
 
 - [x] Four-line self-hosting editions running the same Go core (`Linux Docker / Postgres`, `Desktop Launcher / Wails v3 + SQLite`, `Pocket Node / Android + SQLite`, and `iOS / Android` clients)
 - [x] V5 tiered event pyramid (`block_tier` L0–L3 + orthogonal `significance`) and local-worker recursive derivation with layer-by-layer user confirmation
@@ -52,16 +52,27 @@ These milestones are live across the official release lines (`server v0.3.34`, `
 - [x] Publish the OpenAPI preview GitHub Pre-release ([`object-exchange-v1.0.0-preview.1`](https://github.com/FNB2026/fnb-open/releases/tag/object-exchange-v1.0.0-preview.1))
 - [x] Implement TypeScript Object Exchange SDK source and release-preparation
       tooling (unpublished)
-- [ ] Publish TypeScript SDK preview package after publication authorization
+- [ ] Publish TypeScript SDK preview package after G16 publication authorization
 - [ ] Publish Go SDK preview
 - [x] Provide a local Object Exchange Mock development tool with synthetic data
 - [x] Publish highest-order [FNB Constitution](./CONSTITUTION.md) in `fnb-open`
 - [x] Publish bilingual operator & developer guides (`docs/guide/01`–`05`), `docs/public-manifest.json`, and 17-locale README matrix (`docs/i18n/`)
-- [x] Draft `v0.2` protocol spearhead skeletons (without altering frozen `v0.1.0-preview.1` bytes): [RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) (MCP Personal Memory Profile) & [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md) (Portable Personal Memory Bundle & Cryptographic Erasure)
-- [ ] Advance `v0.2` P1/P2 protocol RFCs after field validation: Gate I Sovereign Identity & `SignedEndpointRecord` (RFC-0007), Signed Update Manifest (RFC-0008), Gate F Federation & Blind Mailbox (RFC-0009), Device-Signed Hash DAG / `ModerationLabel` / Micro-PoW (RFC-0010)
+- [x] Draft `v0.2` protocol spearhead skeletons (without altering frozen `v0.1.0-preview.1` bytes): [RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) (MCP Personal Memory Profile), [RFC-0006](./rfcs/0006-portable-personal-memory-bundle.md) (Portable Personal Memory Bundle & Cryptographic Erasure), and [Digital Continuity Archive v1](./specs/digital-continuity-archive-v1.md)
+- [ ] Add `v0.2` black-box conformance fixtures for RFC-0005 and RFC-0006
 
-## Phase 3: Plugin Ecosystem Preview 📋
+### Post-Field-Validation Protocol Track (`v0.3+`, Decoupled from Phase 2 Closure)
 
+- [ ] Advance next-stage protocol RFCs after field validation: Gate I Sovereign Identity & `SignedEndpointRecord` (RFC-0007), Signed Update Manifest (RFC-0008), Gate F Federation & Blind Mailbox (RFC-0009), Device-Signed Hash DAG / `ModerationLabel` / Micro-PoW (RFC-0010)
+
+## Phase 3: MCP & Plugin Ecosystem Preview 📋
+
+FNB prioritizes **node-native MCP + Scoped Token** as the minimal viable external ecosystem boundary before introducing a general plugin runtime or marketplace.
+
+### MCP Ecosystem Track (Active First)
+- [x] Draft [RFC-0005](./rfcs/0005-mcp-personal-memory-profile.md) and `specs/v0.2/` MCP scoped-grant & tool-audit schemas
+- [ ] Publish MCP black-box conformance fixtures & reference external-agent integration examples
+
+### Plugin Track (Deferred — Composable Capabilities First)
 - [ ] Define plugin manifest standard
 - [ ] Define plugin permission model
 - [ ] Define local-first plugin guidelines
