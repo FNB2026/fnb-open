@@ -33,6 +33,7 @@ All documents under `fnb-open/docs/` are maintained for external users, self-hos
 - [Protocol Preview Status](./protocol-preview-status.md)
 - [Public Docs Manifest (`public-manifest.json`)](./public-manifest.json)
 - [Unfrozen v0.2 Draft Schemas (`specs/v0.2/`)](../specs/v0.2/README.md)
+- [Digital Continuity & Open Archive Spec (v1 Draft)](../specs/digital-continuity-archive-v1.md)
 - [TypeScript Object Exchange SDK (Preview Source)](../sdk/typescript/README.md)
 - [Public Documentation Sanitization Spec](./PUBLIC-DOCS-SANITIZATION-SPEC.md)
 
